@@ -2,13 +2,13 @@
 
 Across a steady oblique shock the specific entropy rises exactly when the component of the upstream Mach number normal to the shock exceeds one. So every oblique shock steeper than the Mach angle increases the entropy.
 
-**Theorem.** Let $\gamma > 1$ and $R > 0$, and let an upstream state $(\rho_1, u_1, v_1, p_1, T_1)$ and a downstream state $(\rho_2, u_2, v_2, p_2, T_2)$ satisfy the [oblique-shock jump conditions](oblique-shock-jump-conditions.md) for $\gamma$ and $R$, so with positive densities, pressures and temperatures. Suppose that $u_1 \ne 0$, so that the line is a shock, and that the two states differ; $u_j$ is the normal and $v_j$ the tangential velocity component relative to the shock line. Let $a_1 = \sqrt{\gamma R T_1}$, and call $|u_1|/a_1$ the upstream normal Mach number. Let $\Delta s$ be the [specific entropy change](../perfect-gas-ports/specific-entropy-change.md) from $(T_1, 1/\rho_1)$ to $(T_2, 1/\rho_2)$ with $c_v = R/(\gamma - 1)$, that is
+**Theorem.** Let $\gamma > 1$ and $R > 0$, and let an upstream state $(\rho_1, u_1, v_1, p_1, T_1)$ and a downstream state $(\rho_2, u_2, v_2, p_2, T_2)$ satisfy the [oblique-shock jump conditions](oblique-shock-jump-conditions.md) for $\gamma$ and $R$, so with positive densities, pressures and temperatures. Suppose that the mass flux $\rho_1 u_1$ is nonzero and that the two states differ, so that the line is a shock; $u_j$ is the normal and $v_j$ the tangential velocity component relative to the shock line. Let $a_1 = \sqrt{\gamma R T_1}$ be the upstream sound speed (the [speed of sound in an ideal gas](../../waves-and-acoustics/sound-in-gases/speed-of-sound-in-an-ideal-gas.md), whose $R/M$ is the specific gas constant $R$ used here), and call $|u_1|/a_1$ the upstream normal Mach number. Let $\Delta s$ be the [specific entropy change](../perfect-gas-ports/specific-entropy-change.md) from $(T_1, 1/\rho_1)$ to $(T_2, 1/\rho_2)$ with $c_v = R/(\gamma - 1)$, that is
 
 $$
 \Delta s = c_v \ln\frac{T_2}{T_1} + R\ln\frac{\rho_1}{\rho_2} .
 $$
 
-Then $\Delta s > 0$ if and only if $|u_1|/a_1 > 1$, and $\Delta s < 0$ if and only if $|u_1|/a_1 < 1$.
+Then $\Delta s > 0$ if and only if $|u_1|/a_1 > 1$, and $\Delta s < 0$ if and only if $|u_1|/a_1 < 1$. So the shock raises the entropy exactly when its upstream normal Mach number exceeds one, and it violates the entropy condition, by lowering the entropy, exactly when that number is below one.
 
 Write $V_1 = \sqrt{u_1^2 + v_1^2}$ for the upstream speed, $M_1 = V_1/a_1$ for the upstream Mach number, and $\beta \in (0, \pi/2]$ for the wave angle between the shock line and the upstream velocity, so that $\sin\beta = |u_1|/V_1$. Then the normal Mach number is $M_1\sin\beta$. Hence, when $M_1 > 1$, the shock increases the entropy if $\arcsin(1/M_1) < \beta \le \pi/2$, and decreases it if $\beta < \arcsin(1/M_1)$.
 
@@ -16,6 +16,7 @@ Write $V_1 = \sqrt{u_1^2 + v_1^2}$ for the upstream speed, $M_1 = V_1/a_1$ for t
 
 - [Oblique-shock jump conditions](oblique-shock-jump-conditions.md)
 - [Specific entropy change of a calorically perfect gas](../perfect-gas-ports/specific-entropy-change.md)
+- [Speed of sound in an ideal gas](../../waves-and-acoustics/sound-in-gases/speed-of-sound-in-an-ideal-gas.md)
 
 ## Proof depends on
 

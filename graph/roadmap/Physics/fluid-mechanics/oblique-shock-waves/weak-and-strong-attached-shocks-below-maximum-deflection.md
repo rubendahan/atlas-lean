@@ -2,13 +2,13 @@
 
 For a fixed supersonic upstream flow, each positive deflection below the maximum is obtained at exactly two wave angles of an oblique shock, a weak one and a strong one. The maximum deflection is obtained at exactly one wave angle, and a larger deflection at none.
 
-**Theorem.** Let $\gamma > 1$ and $R > 0$, and fix a uniform upstream flow of a calorically perfect gas with density $\rho_1 > 0$, temperature $T_1 > 0$, pressure $p_1 = \rho_1 R T_1$ and speed $V_1$, whose Mach number $M_1 = V_1/\sqrt{\gamma R T_1}$ exceeds one. Put $\mu = \arcsin(1/M_1)$. Let $D : [\mu, \pi/2] \to [0, \pi/2)$ be the deflection angle as a function of the wave angle, $\beta^* \in (\mu, \pi/2)$ the wave angle at which it is largest, and $\theta_{\max}(M_1) = D(\beta^*)$ the maximum deflection, as in [Wave angle of maximum deflection of an oblique shock](wave-angle-of-maximum-deflection.md). Then $D$ is strictly increasing on $[\mu, \beta^*]$ and strictly decreasing on $[\beta^*, \pi/2]$. Consequently, for a deflection angle $\theta$:
+**Theorem.** Let $\gamma > 1$ and $R > 0$, and fix a uniform upstream flow of a calorically perfect gas with density $\rho_1 > 0$, temperature $T_1 > 0$, pressure $p_1 = \rho_1 R T_1$ and speed $V_1$, whose Mach number $M_1 = V_1/\sqrt{\gamma R T_1}$, formed with the [speed of sound in an ideal gas](../../waves-and-acoustics/sound-in-gases/speed-of-sound-in-an-ideal-gas.md) (whose $R/M$ is the specific gas constant $R$ used here), exceeds one. Put $\mu = \arcsin(1/M_1)$. Let $D : [\mu, \pi/2] \to [0, \pi/2)$ be the deflection angle as a function of the wave angle, $\beta^* \in (\mu, \pi/2)$ the wave angle at which it is largest, and $\theta_{\max}(M_1) = D(\beta^*)$ the maximum deflection, as in [Wave angle of maximum deflection of an oblique shock](wave-angle-of-maximum-deflection.md). Then $D$ is strictly increasing on $[\mu, \beta^*]$ and strictly decreasing on $[\beta^*, \pi/2]$. Consequently, for a deflection angle $\theta$:
 
 1. if $0 < \theta < \theta_{\max}(M_1)$, exactly two wave angles $\beta \in (\mu, \pi/2]$ satisfy $D(\beta) = \theta$: the weak one, with $\mu < \beta < \beta^*$, and the strong one, with $\beta^* < \beta < \pi/2$;
 2. if $\theta = \theta_{\max}(M_1)$, exactly one does, $\beta = \beta^*$;
 3. if $\theta > \theta_{\max}(M_1)$, none does.
 
-Each of these wave angles exceeds $\mu$. So, by [Deflection angle of an oblique shock](oblique-shock-deflection-angle.md), across the straight line at that wave angle the fixed upstream flow admits exactly one downstream state that satisfies the jump conditions and differs from it. That state is a shock whose deflection is $D(\beta)$, and by [Sign of the entropy change across an oblique shock](entropy-change-across-an-oblique-shock.md) the entropy rises across it.
+Each of these wave angles exceeds $\mu$. So, by [Deflection angle of an oblique shock](oblique-shock-deflection-angle.md), across each prescribed stationary straight line at that wave angle, with its normal and tangent chosen as there, the fixed upstream flow admits exactly one downstream state that satisfies the [oblique-shock jump conditions](oblique-shock-jump-conditions.md) and differs from it. That state is a shock whose deflection is $D(\beta)$, and by [Sign of the entropy change across an oblique shock](entropy-change-across-an-oblique-shock.md) the entropy rises across it.
 
 ## Remarks
 
@@ -17,6 +17,8 @@ The source's claims beyond the statement above. NACA Report 1135 reads off its s
 ## Depends on
 
 - [Wave angle of maximum deflection of an oblique shock](wave-angle-of-maximum-deflection.md)
+- [Oblique-shock jump conditions](oblique-shock-jump-conditions.md)
+- [Speed of sound in an ideal gas](../../waves-and-acoustics/sound-in-gases/speed-of-sound-in-an-ideal-gas.md)
 - [Deflection angle of an oblique shock](oblique-shock-deflection-angle.md)
 - [Sign of the entropy change across an oblique shock](entropy-change-across-an-oblique-shock.md)
 

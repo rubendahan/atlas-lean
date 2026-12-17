@@ -18,7 +18,7 @@ The maximum deflection is $\theta_{\max}(M_1) = D(\beta^*)$, and $0 < \theta_{\m
 
 ## Remarks
 
-The source's claims beyond the statement above. For upstream Mach numbers just above one, NACA Report 1135 approximates the maximum deflection, in radians, by $\frac{4}{3\sqrt3\,(\gamma + 1)}\,\frac{(M_1^2 - 1)^{3/2}}{M_1^2}$ (eq. (170), p. 624). It also notes that the shock on a wedge whose half-angle is below $\sin^{-1}(1/\gamma)$, about $45.6^\circ$ for $\gamma = 7/5$, becomes attached once the Mach number is large enough (p. 624). The Oxford notes say that, at a fixed wave angle, the deflection grows with the upstream Mach number. So the largest deflection over all wave angles and Mach numbers is the one of the hypersonic limit $M_1 \to \infty$, which satisfies $\tan^2\theta = 1/(\gamma^2 - 1)$ (Section 5.5, eqs. (5.87)–(5.89), p. 90).
+The source's claims beyond the statement above. For upstream Mach numbers just above one, NACA Report 1135 approximates the maximum deflection, in radians, by $\frac{4}{3\sqrt3\,(\gamma + 1)}\,\frac{(M_1^2 - 1)^{3/2}}{M_1^2}$ (eq. (170), p. 624). It also notes that the shock on a wedge whose half-angle is below $\sin^{-1}(1/\gamma)$, about $45.6^\circ$ for $\gamma = 7/5$, becomes attached once the Mach number is large enough (p. 624). The Oxford notes say that, at a fixed wave angle, the deflection grows with the upstream Mach number, towards its hypersonic form (5.87). So the deflections at finite Mach numbers stay below the critical value of the hypersonic limit $M_1 \to \infty$, where $\tan^2\theta = 1/(\gamma^2 - 1)$, and approach it (Section 5.5, eqs. (5.87)–(5.89), p. 90).
 
 ## Depends on
 

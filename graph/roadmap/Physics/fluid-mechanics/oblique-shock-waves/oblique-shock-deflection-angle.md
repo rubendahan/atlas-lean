@@ -2,7 +2,7 @@
 
 Fix a uniform supersonic stream of Mach number $M_1$ and a straight line at a wave angle $\beta$, steeper than the Mach angle, to the stream. Across that line the stream admits exactly one shocked downstream state, which turns it through a deflection angle $\theta$ given explicitly by $\beta$, $M_1$ and the ratio of specific heats $\gamma$.
 
-**Theorem.** Let $\gamma > 1$ and $R > 0$. Fix a uniform upstream flow of a calorically perfect gas with density $\rho_1 > 0$, temperature $T_1 > 0$, pressure $p_1 = \rho_1 R T_1$, speed $V_1 > 0$, sound speed $a_1 = \sqrt{\gamma R T_1}$ and Mach number $M_1 = V_1/a_1 > 1$. Fix also a stationary straight line that makes the wave angle $\beta$ with the upstream velocity, where
+**Theorem.** Let $\gamma > 1$ and $R > 0$. Fix a uniform upstream flow of a calorically perfect gas with density $\rho_1 > 0$, temperature $T_1 > 0$, pressure $p_1 = \rho_1 R T_1$, speed $V_1 > 0$, sound speed $a_1 = \sqrt{\gamma R T_1}$ (the [speed of sound in an ideal gas](../../waves-and-acoustics/sound-in-gases/speed-of-sound-in-an-ideal-gas.md), whose $R/M$ is the specific gas constant $R$ used here) and Mach number $M_1 = V_1/a_1 > 1$. Fix also a stationary straight line that makes the wave angle $\beta$ with the upstream velocity, where
 
 $$
 \arcsin(1/M_1) < \beta \le \pi/2 .
@@ -14,7 +14,7 @@ $$
 r = \frac{(\gamma + 1)m}{(\gamma - 1)m + 2}, \qquad P = \frac{2\gamma m - (\gamma - 1)}{\gamma + 1} .
 $$
 
-1. Among the downstream states $(\rho_2, u_2, v_2, p_2, T_2)$ that satisfy the [oblique-shock jump conditions](oblique-shock-jump-conditions.md) with $(\rho_1, u_1, v_1, p_1, T_1)$ across this line, so with positive density and pressure, exactly one differs from $(\rho_1, u_1, v_1, p_1, T_1)$. Because $\rho_1 u_1 \ne 0$, gas crosses the line, which therefore carries a shock. The state is
+1. Among the downstream states $(\rho_2, u_2, v_2, p_2, T_2)$ that satisfy the [oblique-shock jump conditions](oblique-shock-jump-conditions.md) with $(\rho_1, u_1, v_1, p_1, T_1)$ across this line, so with positive density and pressure, exactly one differs from $(\rho_1, u_1, v_1, p_1, T_1)$. It has a nonzero mass flux, so the line carries a shock. Its upstream normal Mach number $M_1\sin\beta$ exceeds one, so by [Sign of the entropy change across an oblique shock](entropy-change-across-an-oblique-shock.md) the entropy rises across it, as the entropy condition requires. The state is
 
     $$
     \rho_2 = r\rho_1, \qquad u_2 = u_1/r, \qquad v_2 = v_1, \qquad p_2 = P p_1, \qquad T_2 = (P/r)\,T_1 .
@@ -31,6 +31,8 @@ $$
 ## Depends on
 
 - [Oblique-shock jump conditions](oblique-shock-jump-conditions.md)
+- [Speed of sound in an ideal gas](../../waves-and-acoustics/sound-in-gases/speed-of-sound-in-an-ideal-gas.md)
+- [Sign of the entropy change across an oblique shock](entropy-change-across-an-oblique-shock.md)
 
 ## Proof depends on
 
@@ -38,6 +40,7 @@ $$
 - [Classification of normal-shock branches](../perfect-gas-ports/normal-shock-classification.md)
 - [Distinct branch of the normal-shock jump conditions](../perfect-gas-ports/is-normal-shock-jump-distinct.md)
 - [The distinct branch is physical only above the pressure-positivity threshold](../perfect-gas-ports/is-normal-shock-jump-distinct-pos-iff.md)
+- [Sign of the entropy change across an oblique shock](entropy-change-across-an-oblique-shock.md)
 
 ## Sources
 
