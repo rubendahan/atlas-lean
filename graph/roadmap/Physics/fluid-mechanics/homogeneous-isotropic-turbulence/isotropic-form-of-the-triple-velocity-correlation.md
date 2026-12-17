@@ -10,7 +10,7 @@ Let $u$ be a homogeneous and isotropic random velocity field, with triple veloci
 
 2. $S_{ijk}(\mathbf r) = -2\big(C_{ij,k}(\mathbf r) + C_{ik,j}(\mathbf r) + C_{jk,i}(\mathbf r)\big)$ for every $\mathbf r$.
 
-Suppose moreover that $C_{ij,k}$ is continuously differentiable on $\mathbb R^3 \setminus \{0\}$ and divergence-free in its last index there, $\partial C_{ij,k}/\partial r_k = 0$ for $\mathbf r \neq 0$ (the form the incompressibility $\nabla\cdot u = 0$ at the point $\mathbf x_2$ takes for the correlation when the derivative may be taken inside the average), and that $C_{ij,k}$ is bounded on $\{\mathbf r : 0 < |\mathbf r| < \delta\}$ for some $\delta > 0$. Then $A$ is continuously differentiable on $(0, \infty)$, and:
+Suppose moreover that $C_{ij,k}$ is continuously differentiable on $\mathbb R^3 \setminus \{0\}$ and that for all $i, j$ the vector field $\mathbf r \mapsto (C_{ij,1}(\mathbf r), C_{ij,2}(\mathbf r), C_{ij,3}(\mathbf r))$ has zero [divergence](../../../Analysis/partial-differential-equations/singularity-formation-for-the-euler-equations/div.md) there, $\partial C_{ij,k}/\partial r_k = 0$ for $\mathbf r \neq 0$ (the form the incompressibility $\nabla\cdot u = 0$ at the point $\mathbf x_2$ takes for the correlation when the derivative may be taken inside the average), and that $C_{ij,k}$ is bounded on $\{\mathbf r : 0 < |\mathbf r| < \delta\}$ for some $\delta > 0$. Then $A$ is continuously differentiable on $(0, \infty)$, and:
 
 3. $B = -\dfrac{1}{2r}\dfrac{d(r^2A)}{dr}$ and $3A + 2B + D = 0$, so that $D = rA' - A$ and, for $\mathbf r \neq 0$,
 
@@ -27,6 +27,7 @@ Suppose moreover that $C_{ij,k}$ is continuously differentiable on $\mathbb R^3 
 ## Depends on
 
 - [Velocity correlation and structure functions of homogeneous isotropic turbulence](velocity-correlation-and-structure-functions.md)
+- [Divergence](../../../Analysis/partial-differential-equations/singularity-formation-for-the-euler-equations/div.md)
 
 ## Proof depends on
 

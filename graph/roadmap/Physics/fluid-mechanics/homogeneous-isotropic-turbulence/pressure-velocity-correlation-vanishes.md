@@ -6,14 +6,14 @@ Let $u$ be a random velocity field and $P$ a random pressure field on $\mathbb R
 
 - (homogeneity) there is a function $B : \mathbb R^3 \to \mathbb R^3$ with $\langle u_i(\mathbf x_1)\,P(\mathbf x_2)\rangle = B_i(\mathbf x_1 - \mathbf x_2)$ for all $\mathbf x_1, \mathbf x_2 \in \mathbb R^3$ and $i = 1, 2, 3$;
 - (isotropy, reflections included) $B(R\mathbf r) = R\,B(\mathbf r)$ for every $R \in O(3)$ and every $\mathbf r \in \mathbb R^3$;
-- (incompressibility) $B$ is continuously differentiable on $\mathbb R^3 \setminus \{0\}$ and divergence-free there, $\partial B_i/\partial r_i = 0$, which is the form $\nabla\cdot u = 0$ takes for the correlation when the derivative may be taken inside the average;
+- (incompressibility) $B$ is continuously differentiable on $\mathbb R^3 \setminus \{0\}$ and has zero [divergence](../../../Analysis/partial-differential-equations/singularity-formation-for-the-euler-equations/div.md) there, $\partial B_i/\partial r_i = 0$, which is the form $\nabla\cdot u = 0$ takes for the correlation when the derivative may be taken inside the average;
 - (finiteness at coincidence) $B$ is bounded on $\{\mathbf r : 0 < |\mathbf r| < \delta\}$ for some $\delta > 0$.
 
 Then $B \equiv 0$: $\langle u_i(\mathbf x_1)\,P(\mathbf x_2)\rangle = 0$ for all $\mathbf x_1, \mathbf x_2 \in \mathbb R^3$ and $i = 1, 2, 3$.
 
 ## Depends on
 
-None.
+- [Divergence](../../../Analysis/partial-differential-equations/singularity-formation-for-the-euler-equations/div.md)
 
 ## Proof depends on
 
