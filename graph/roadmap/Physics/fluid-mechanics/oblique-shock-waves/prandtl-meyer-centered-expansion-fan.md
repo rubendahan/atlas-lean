@@ -22,11 +22,10 @@ so an attached supersonic expansion from $M_1 \ge 1$ exists if and only if $0 \l
 
 ## Context
 
-Isentropic supersonic counterpart to oblique shock waves, explicitly complementing the oblique-shock branch classification for convex corner expansions.
+Isentropic supersonic counterpart to oblique shock waves, explicitly complementing the [oblique-shock branch classification](weak-and-strong-attached-shocks-below-maximum-deflection.md) for convex corner expansions.
 
 ## Depends on
 
-- [Weak and strong branches of the attached oblique shock](weak-and-strong-oblique-shock-branches.md)
 - [Speed of sound in an ideal gas](../../waves-and-acoustics/sound-in-gases/speed-of-sound-in-an-ideal-gas.md)
 
 ## Proof depends on
