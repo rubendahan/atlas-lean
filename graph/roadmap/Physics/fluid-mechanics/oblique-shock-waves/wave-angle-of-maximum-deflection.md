@@ -1,8 +1,8 @@
 # Wave angle of maximum deflection of an oblique shock
 
-For a given supersonic upstream Mach number, the deflection of an attached oblique shock vanishes at the Mach angle and at the normal shock, and reaches its maximum at exactly one wave angle, given in closed form.
+For a given supersonic upstream Mach number, the deflection of an oblique shock is zero in the Mach-wave limit, where the wave angle equals the Mach angle, and zero for the normal shock. In between it is positive, and it is largest at exactly one wave angle, given in closed form.
 
-**Theorem.** Let $\gamma > 1$ and $M_1 > 1$, and put $\mu = \arcsin(1/M_1)$. Let $D : [\mu, \pi/2] \to [0, \pi/2)$ be the deflection angle as a function of the wave angle $\beta$, as in [Deflection angle of an oblique shock](oblique-shock-deflection-angle.md) for $\beta > \mu$ and extended to $\beta = \mu$ by the same formula: $D(\pi/2) = 0$ and, for $\mu \le \beta < \pi/2$,
+**Theorem.** Let $\gamma > 1$ and $M_1 > 1$, and put $\mu = \arcsin(1/M_1)$. Let $D : [\mu, \pi/2] \to [0, \pi/2)$ be the deflection angle as a function of the wave angle $\beta$. It is the deflection of [Deflection angle of an oblique shock](oblique-shock-deflection-angle.md) for $\beta > \mu$, extended to $\beta = \mu$ by the same formula: $D(\pi/2) = 0$ and, for $\mu \le \beta < \pi/2$,
 
 $$
 D(\beta) = \arctan\left(2\cot\beta\,\frac{M_1^2\sin^2\beta - 1}{M_1^2(\gamma + \cos 2\beta) + 2}\right).
@@ -18,7 +18,7 @@ The maximum deflection is $\theta_{\max}(M_1) = D(\beta^*)$, and $0 < \theta_{\m
 
 ## Remarks
 
-The source's claims beyond the statement above. NACA Report 1135, p. 624, gives the approximation $\theta_{\max} \approx \frac{4}{3\sqrt3\,(\gamma + 1)}\,\frac{(M_1^2 - 1)^{3/2}}{M_1^2}$ (in radians) for Mach numbers close to one, eq. (170), and states that at sufficiently high Mach numbers the shock is attached to a wedge whose semivertex angle is below $\sin^{-1}(1/\gamma)$, which is $45.6^\circ$ for $\gamma = 7/5$.
+The source's claims beyond the statement above. For upstream Mach numbers just above one, NACA Report 1135 approximates the maximum deflection, in radians, by $\frac{4}{3\sqrt3\,(\gamma + 1)}\,\frac{(M_1^2 - 1)^{3/2}}{M_1^2}$ (eq. (170), p. 624). It also notes that the shock on a wedge whose half-angle is below $\sin^{-1}(1/\gamma)$, about $45.6^\circ$ for $\gamma = 7/5$, becomes attached once the Mach number is large enough (p. 624). The Oxford notes say that, at a fixed wave angle, the deflection grows with the upstream Mach number. So the largest deflection over all wave angles and Mach numbers is the one of the hypersonic limit $M_1 \to \infty$, which satisfies $\tan^2\theta = 1/(\gamma^2 - 1)$ (Section 5.5, eqs. (5.87)–(5.89), p. 90).
 
 ## Depends on
 
@@ -30,4 +30,5 @@ None.
 
 ## Sources
 
-- Ames Research Staff, *Equations, tables, and charts for compressible flow*, NACA Report 1135, 1953, [NASA Technical Reports Server](https://ntrs.nasa.gov/citations/19930091059), which writes $\theta$ for the wave angle and $\delta$ for the deflection: the Mach angle $\mu = \sin^{-1}(1/M)$ in the list of symbols on p. 613; the deflection relations (139a) and (139b) on p. 621; and, on p. 624, the wave angle for maximum stream deflection, eq. (168).
+- Ames Research Staff, *Equations, tables, and charts for compressible flow*, NACA Report 1135, 1953, [NASA Technical Reports Server](https://ntrs.nasa.gov/citations/19930091059), which writes $\theta$ for the wave angle and $\delta$ for the deflection. Used: the Mach angle $\mu = \sin^{-1}(1/M)$ in the list of symbols, p. 613; the deflection relations (139a) and (139b), p. 621; and the wave angle of maximum deflection, eq. (168), p. 624.
+- University of Oxford, Mathematical Institute, *B5.4 Waves and Compressible Flow*, lecture notes, Hilary Term 2026 (PDF dated 24 September 2025), [course file](https://courses.maths.ox.ac.uk/pluginfile.php/117965/mod_resource/content/5/wcf.pdf). Used: on p. 89, the deflection formula (5.85) in terms of $\tan\beta$ and its zero at $\sin\beta = 1/M_1$, eq. (5.86); and, on p. 90, the statement that for every $\gamma$ and every $M_1 > 1$ the right-hand side of (5.85), as a function of $\tan\beta$, first increases, up to a positive maximum, and then decreases, tending to zero (Figure 5.12 on p. 89).

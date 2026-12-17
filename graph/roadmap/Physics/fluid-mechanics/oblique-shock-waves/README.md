@@ -4,7 +4,7 @@
 - [Prandtl–Meyer centered expansion fan and turning-angle function](prandtl-meyer-centered-expansion-fan.md)
 - [Rankine–Hugoniot jump condition for hyperbolic systems of conservation laws](rankine-hugoniot-jump-condition-for-hyperbolic-systems.md)
 - [Oblique-shock jump conditions](oblique-shock-jump-conditions.md)
-- [An oblique shock acts as a normal shock on the normal velocity component](oblique-shock-acts-as-a-normal-shock.md)
+- [Normal velocity components across an oblique shock satisfy the normal-shock conditions](oblique-shock-reduces-to-a-normal-shock.md)
 - [Deflection angle of an oblique shock (θ–β–M relation)](oblique-shock-deflection-angle.md)
 - [Sign of the entropy change across an oblique shock](entropy-change-across-an-oblique-shock.md)
 - [Wave angle of maximum deflection of an oblique shock](wave-angle-of-maximum-deflection.md)
