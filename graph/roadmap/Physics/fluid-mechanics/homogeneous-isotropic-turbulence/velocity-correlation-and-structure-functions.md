@@ -27,11 +27,11 @@ $C_{ij}$ is the *two-point velocity correlation* and $C_{ij,k}$ the *triple velo
 
     the longitudinal and transverse structure functions $S_{LL}(\mathbf r) = \hat r_i\hat r_j\,S_{ij}(\mathbf r)$ and $S_{TT}(\mathbf r) = \frac12(\delta_{ij} - \hat r_i\hat r_j)\,S_{ij}(\mathbf r)$, and the *longitudinal third-order structure function* $S_{LLL}(\mathbf r) = \hat r_i\hat r_j\hat r_k\,S_{ijk}(\mathbf r)$.
 
-For a field that also depends on time $t$, all these functions are taken at each fixed $t$ and written $C_{ij}(\mathbf r; t)$, $E(t)$, and so on. By [Isotropic form of the two-point velocity correlation](isotropic-form-of-the-two-point-velocity-correlation.md), $C_{LL}$, $C_{TT}$, $S_{LL}$ and $S_{TT}$ depend on $\mathbf r$ only through $r$, and they are the coefficients of the decomposition of $C_{ij}$ and $S_{ij}$ along and across $\hat{\mathbf r}$. For a triple correlation that satisfies the regularity and incompressibility conditions of [Isotropic form of the triple velocity correlation](isotropic-form-of-the-triple-velocity-correlation.md), that page gives $S_{LLL}(\mathbf r) = 12A(r)$, so $S_{LLL}$ too is a function of $r$ alone, written $S_{LLL}(r)$.
+For a field that also depends on time $t$, all these functions are taken at each fixed $t$ and written $C_{ij}(\mathbf r; t)$, $E(t)$, and so on. By [Isotropic form of the two-point velocity correlation](isotropic-form-of-the-two-point-velocity-correlation.md), $C_{LL}$, $C_{TT}$, $S_{LL}$ and $S_{TT}$ depend on $\mathbf r$ only through $r$, and they are the coefficients of the decomposition of $C_{ij}$ and $S_{ij}$ along and across $\hat{\mathbf r}$. For a triple correlation that satisfies the regularity, incompressibility and boundedness-near-$0$ conditions of [Isotropic form of the triple velocity correlation](isotropic-form-of-the-triple-velocity-correlation.md), that page gives $S_{LLL}(\mathbf r) = 12A(r)$, so $S_{LLL}$ too is a function of $r$ alone, written $S_{LLL}(r)$.
 
 ## Depends on
 
-None.
+- [Probability measure](../../../Probability/foundations/probability-measures/is-probability-measure.md)
 
 ## Proof depends on
 
