@@ -34,7 +34,7 @@ Suppose moreover that $C_{ij,k}$ is continuously differentiable on $\mathbb R^3 
 
 ## Remarks
 
-The source's claims beyond the statement above. The odd parity of the triple correlation comes from its odd number of velocities (Section 6.3.2, p. 236). The source fixes the constant in $r^2(3A + 2B + D) = \text{const}$ by noting that the triple correlation vanishes at zero separation, since no invariant rank-three tensor has the required symmetry (p. 237), and it describes the three-point function through $S_{LLL}$ from then on (p. 238).
+The source's claims beyond the statement above. The odd parity of the triple correlation comes from its odd number of velocities (Section 6.3.2, p. 236). The source fixes the constant in $r^2(3A + 2B + D) = \text{const}$ by noting that the triple correlation vanishes at zero separation, since no invariant rank-three tensor has the required symmetry (p. 237), and it uses $S_{LLL}$ to represent the three-point function thereafter (p. 238).
 
 ## Sources
 
