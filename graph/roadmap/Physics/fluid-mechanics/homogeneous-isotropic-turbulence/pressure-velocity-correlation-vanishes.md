@@ -1,0 +1,28 @@
+# The pressure–velocity correlation of isotropic incompressible turbulence vanishes
+
+In homogeneous isotropic turbulence of an incompressible fluid, the average of the product of the velocity at one point and the pressure at another vanishes, provided it stays bounded as the two points merge.
+
+Let $u$ be a random velocity field and $P$ a random pressure field on $\mathbb R^3$ at a fixed time, defined on one probability space with average $\langle\cdot\rangle$, such that each product $u_i(\mathbf x_1)P(\mathbf x_2)$ is integrable. Suppose that:
+
+- (homogeneity) there is a function $B : \mathbb R^3 \to \mathbb R^3$ with $\langle u_i(\mathbf x_1)\,P(\mathbf x_2)\rangle = B_i(\mathbf x_1 - \mathbf x_2)$ for all $\mathbf x_1, \mathbf x_2 \in \mathbb R^3$ and $i = 1, 2, 3$;
+- (isotropy, reflections included) $B(R\mathbf r) = R\,B(\mathbf r)$ for every $R \in O(3)$ and every $\mathbf r \in \mathbb R^3$;
+- (incompressibility) $B$ is continuously differentiable on $\mathbb R^3 \setminus \{0\}$ and divergence-free there, $\partial B_i/\partial r_i = 0$, which is the form $\nabla\cdot u = 0$ takes for the correlation when the derivative may be taken inside the average;
+- (finiteness at coincidence) $B$ is bounded on $\{\mathbf r : 0 < |\mathbf r| < \delta\}$ for some $\delta > 0$.
+
+Then $B \equiv 0$: $\langle u_i(\mathbf x_1)\,P(\mathbf x_2)\rangle = 0$ for all $\mathbf x_1, \mathbf x_2 \in \mathbb R^3$ and $i = 1, 2, 3$.
+
+## Depends on
+
+None.
+
+## Proof depends on
+
+- [Integral of a derivative on an ordered interval](../../../Analysis/real-functions/integration/integral-of-a-derivative-on-an-ordered-interval.md)
+
+## Remarks
+
+The source's claims beyond the statement above. The source uses the result to drop the two pressure terms from the evolution equation of the two-point velocity correlation, the step that leads to the [von Kármán–Howarth equation](von-karman-howarth-equation.md) (Section 6.3.1, pp. 233–234).
+
+## Sources
+
+- D. Tong, *Fluid Mechanics*, University of Cambridge lecture notes, PDF version dated 10 June 2026, Section 6.3.1, "Navier-Stokes for Correlation Functions", the claim that the pressure terms vanish and its proof, p. 234; [lecture notes (PDF)](https://www.damtp.cam.ac.uk/user/tong/fluids/fluids.pdf).

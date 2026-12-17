@@ -13,6 +13,7 @@ Hydrostatics and elementary fluid dynamics: hydrostatic pressure and buoyancy, B
 - [Stokes settling velocity](stokes-settling-velocity/README.md)
 - [Filtration and sedimentation](filtration-and-sedimentation/README.md)
 - [Flow in porous media](flow-in-porous-media/README.md)
+- [Homogeneous isotropic turbulence](homogeneous-isotropic-turbulence/README.md)
 - [Reynolds transport theorem](reynolds-transport-theorem/README.md)
 - [Thin-airfoil theory](thin-airfoil-theory/README.md)
 - [Thin-film lubrication](thin-film-lubrication/README.md)
