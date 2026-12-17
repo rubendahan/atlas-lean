@@ -2,7 +2,7 @@
 
 Across a steady oblique shock the specific entropy rises exactly when the component of the upstream Mach number normal to the shock exceeds one. So every oblique shock steeper than the Mach angle increases the entropy.
 
-**Theorem.** Let $\gamma > 1$ and $R > 0$, and let an upstream state $(\rho_1, u_1, v_1, p_1, T_1)$ and a downstream state $(\rho_2, u_2, v_2, p_2, T_2)$ with $\rho_1, T_1, \rho_2, T_2 > 0$ and $u_1 \ne 0$ satisfy the [oblique-shock jump conditions](oblique-shock-jump-conditions.md) for $\gamma$ and $R$ and differ from each other; $u_j$ is the normal and $v_j$ the tangential velocity component relative to the shock line. Let $a_1 = \sqrt{\gamma R T_1}$, and call $|u_1|/a_1$ the upstream normal Mach number. Let $\Delta s$ be the [specific entropy change](../perfect-gas-ports/specific-entropy-change.md) from $(T_1, 1/\rho_1)$ to $(T_2, 1/\rho_2)$ with $c_v = R/(\gamma - 1)$, that is
+**Theorem.** Let $\gamma > 1$ and $R > 0$, and let an upstream state $(\rho_1, u_1, v_1, p_1, T_1)$ and a downstream state $(\rho_2, u_2, v_2, p_2, T_2)$ satisfy the [oblique-shock jump conditions](oblique-shock-jump-conditions.md) for $\gamma$ and $R$, so with positive densities, pressures and temperatures. Suppose that $u_1 \ne 0$, so that the line is a shock, and that the two states differ; $u_j$ is the normal and $v_j$ the tangential velocity component relative to the shock line. Let $a_1 = \sqrt{\gamma R T_1}$, and call $|u_1|/a_1$ the upstream normal Mach number. Let $\Delta s$ be the [specific entropy change](../perfect-gas-ports/specific-entropy-change.md) from $(T_1, 1/\rho_1)$ to $(T_2, 1/\rho_2)$ with $c_v = R/(\gamma - 1)$, that is
 
 $$
 \Delta s = c_v \ln\frac{T_2}{T_1} + R\ln\frac{\rho_1}{\rho_2} .
