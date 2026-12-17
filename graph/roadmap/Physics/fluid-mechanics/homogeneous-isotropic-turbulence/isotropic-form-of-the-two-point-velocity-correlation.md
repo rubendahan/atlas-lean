@@ -20,7 +20,8 @@ Let $u$ be a homogeneous and isotropic random velocity field, with two-point cor
 
 ## Proof depends on
 
-None.
+- [Additivity of the integral of integrable functions](../../../MeasureTheory/integration/nonnegative-lebesgue-integral/additivity-of-the-integral/integral-add.md)
+- [Homogeneity of the integral](../../../MeasureTheory/integration/nonnegative-lebesgue-integral/additivity-of-the-integral/integral-smul.md)
 
 ## Remarks
 
