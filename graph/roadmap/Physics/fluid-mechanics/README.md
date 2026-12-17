@@ -10,6 +10,7 @@ Hydrostatics and elementary fluid dynamics: hydrostatic pressure and buoyancy, B
 - [Oblique shock waves](oblique-shock-waves/README.md)
 - [Pipe-flow networks](pipe-flow-networks/README.md)
 - [Resultant of a linear pressure distribution](resultant-of-a-linear-pressure-distribution/README.md)
+- [Slow viscous flow](slow-viscous-flow/README.md)
 - [Stokes settling velocity](stokes-settling-velocity/README.md)
 - [Filtration and sedimentation](filtration-and-sedimentation/README.md)
 - [Flow in porous media](flow-in-porous-media/README.md)
