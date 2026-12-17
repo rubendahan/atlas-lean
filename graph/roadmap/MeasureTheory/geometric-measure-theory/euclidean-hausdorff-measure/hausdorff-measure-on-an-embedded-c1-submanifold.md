@@ -6,7 +6,7 @@ Let $n \ge 1$ and $k \ge 0$ be integers, and let $M \subseteq \mathbb R^{n+k}$ b
 
 $$\mathcal H^n(A) = \int_{\psi^{-1}(A)} \sqrt{\det\big(\partial_i \psi(\xi) \cdot \partial_j \psi(\xi)\big)_{i, j = 1}^{n}}\; d\xi,$$
 
-the integral being taken with respect to Lebesgue measure on $\mathbb R^n$. So $\mathcal H^n$, restricted to the Borel subsets of $M$, is the volume measure of $M$ for the metric $g_{ij} = \partial_i \psi \cdot \partial_j \psi$ that $M$ inherits from $\mathbb R^{n+k}$. For $n = 2$ and $k = 1$ it is the area measure of an embedded $C^1$ surface in $\mathbb R^3$.
+the integral being the lower Lebesgue integral of a nonnegative function with respect to Lebesgue measure on $\mathbb R^n$, with values in $[0, \infty]$; both sides may be infinite. So $\mathcal H^n$, restricted to the Borel subsets of $M$, is the volume measure of $M$ for the metric $g_{ij} = \partial_i \psi \cdot \partial_j \psi$ that $M$ inherits from $\mathbb R^{n+k}$. For $n = 2$ and $k = 1$ it is the area measure of an embedded $C^1$ surface in $\mathbb R^3$.
 
 ## Depends on
 
@@ -14,12 +14,13 @@ the integral being taken with respect to Lebesgue measure on $\mathbb R^n$. So $
 - [Fréchet derivative at a point](../../../Analysis/calculus-in-normed-spaces/frechet-derivatives/derivative-at-a-point.md)
 - [Continuous differentiability on a set](../../../Analysis/calculus-in-normed-spaces/smooth-maps/continuous-differentiability-on-a-set.md)
 - [Determinant of a linear map](../../../LinearAlgebra/determinants-and-matrix-identities/determinants-of-linear-maps/determinant-of-a-linear-map/det.md)
-- [Bochner integral](../../integration/nonnegative-lebesgue-integral/lebesgue-integral/integral.md)
+- [Lower Lebesgue integral](../../integration/nonnegative-lebesgue-integral/lebesgue-integral/lintegral.md)
+- [Area formula for locally Lipschitz maps](area-formula-for-locally-lipschitz-maps.md): the result this page specializes; the order between the two new pages.
 
 ## Proof depends on
 
-- [Area formula for locally Lipschitz maps](area-formula-for-locally-lipschitz-maps.md), applied to $\psi$, which is locally Lipschitz because it is continuously differentiable, on the set $\psi^{-1}(A)$, where $\psi$ is injective; its Jacobian $\sqrt{\det(D\psi^{\mathsf T} D\psi)}$ is the density above.
+- [Area formula for locally Lipschitz maps](area-formula-for-locally-lipschitz-maps.md), applied to $\psi$, which is Lipschitz on every closed ball contained in $V$ because its derivative is continuous, hence bounded, on such a ball, on the set $\psi^{-1}(A)$, where $\psi$ is injective; its Jacobian $\sqrt{\det(D\psi^{\mathsf T} D\psi)}$ is the density above.
 
 ## Sources
 
-- L. Simon, *Introduction to Geometric Measure Theory*, lecture notes, version of 5 March 2018 (© 2017, 2018), [Chapter 2, §3, Example 3.5(2), pp. 60–61](https://math.stanford.edu/~lms/ntu-gmt-text.pdf), which proves the identity by the area formula (Theorem 3.3, p. 57), with the local parametrizations ("local coordinate representations") of an embedded $C^q$ submanifold defined in §4, (4.1), p. 61, and the normalization of Hausdorff measure in Chapter 1, §2, equations (2.1)–(2.2), p. 11.
+- L. Simon, *Introduction to Geometric Measure Theory*, lecture notes, version last updated 7 March 2018 (© 2017, 2018), [Chapter 2, §3, Example 3.5(2), pp. 60–61](https://math.stanford.edu/~lms/ntu-gmt-text.pdf), which proves the identity by the area formula (Theorem 3.3, p. 57), with the local parametrizations ("local coordinate representations") of an embedded $C^q$ submanifold defined in §4, (4.1), p. 61, and the normalization of Hausdorff measure in Chapter 1, §2, equations (2.1)–(2.2), p. 11, under which it agrees with Lebesgue measure on $\mathbb R^n$ (Theorem 2.6, p. 12).

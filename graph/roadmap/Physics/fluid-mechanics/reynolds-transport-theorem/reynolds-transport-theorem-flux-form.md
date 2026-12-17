@@ -18,6 +18,7 @@ where $dA$ is the surface measure of $\partial \Omega(t)$: two-dimensional Hausd
 - [Gradient of a function on Euclidean coordinate space](../../../Probability/stochastic-calculus/fokker-planck-equation/grad.md)
 - [Has C1 Boundary With Normal](../../fields-electromagnetism/electrostatics/has-c1-boundary-with-normal.md): the $C^1$ boundary and its outward unit normal.
 - [Surface measure of $\partial \Omega$](../../../Biology/cancer-genomics/branching-and-phenotype-structured-tumour-models/phenotype-structured-models-of-tumour-evolution/part-02/surface-measure.md)
+- [Hausdorff measure on an embedded C¹ submanifold](../../../MeasureTheory/geometric-measure-theory/euclidean-hausdorff-measure/hausdorff-measure-on-an-embedded-c1-submanifold.md): the order between the new pages; the proof uses it as described below.
 
 ## Proof depends on
 
