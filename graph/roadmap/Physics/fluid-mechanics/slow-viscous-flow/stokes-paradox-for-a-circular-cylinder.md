@@ -22,6 +22,7 @@ where $\Delta = \partial^2/\partial x^2 + \partial^2/\partial y^2$ acts on each 
 - [The planar Laplacian in polar coordinates](../../../Analysis/potential-theory/poisson-integral-formula-on-a-disc/fourier-separation/planar-laplacian-in-polar-coordinates.md)
 - [Coefficient identity for a $C^1$ periodic function](../../../Analysis/harmonic-analysis/fourier-series/absolutely-convergent-fourier-series/fourier-coeff-on-eq-of-has-deriv-at.md): integrating by parts in $\theta$ isolates the $\sin\theta$ coefficient of the stream function and expresses the matching coefficients of the velocity through it.
 - [Radial equation for a biharmonic angular mode](../../../Analysis/potential-theory/biharmonic-fourier-modes-in-a-disk/radial-equation-for-a-biharmonic-angular-mode.md): the $\sin\theta$ coefficient solves the radial equation of the mode $n = 1$.
+- [Indicial powers for the biharmonic mode](../../../Analysis/potential-theory/biharmonic-fourier-modes-in-a-disk/indicial-powers-for-the-biharmonic-mode.md): for $n = 1$ the exponents are $-1$, $1$, $1$ and $3$, the repeated exponent $1$ giving the further solution $r\ln r$.
 - [Global existence and uniqueness for homogeneous linear ODEs](../../../Analysis/ordinary-differential-equations/linear-systems-and-fundamental-matrices/exists-unique-has-deriv-at-eq-continuous.md): the radial equation has the four-dimensional solution space spanned by $r^{-1}$, $r$, $r\ln r$ and $r^3$.
 
 ## Remarks
