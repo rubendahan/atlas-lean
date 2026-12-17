@@ -32,7 +32,7 @@ Let $\rho > 0$, $g > 0$ and $\gamma > 0$, and let $l_c = \sqrt{\gamma/(\rho g)}$
 
 ## Proof depends on
 
-None.
+- [Variation of constants on a compact interval](../../../Analysis/ordinary-differential-equations/variation-of-constants-on-a-compact-interval.md)
 
 ## Remarks
 
