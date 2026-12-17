@@ -12,7 +12,7 @@ $$\Delta\phi = 0 \ (r < a), \qquad \Delta\phi' = 0 \ (r > a), \qquad \phi' \to 0
 
 $$\frac{\partial\zeta}{\partial t} = \frac{\partial\phi}{\partial r} = \frac{\partial\phi'}{\partial r} \quad (r = a), \qquad p - p' = \gamma\Big(\frac2a + \frac{(n-1)(n+2)}{a^2}\,\zeta\Big) \quad (r = a),$$
 
-the last condition being the pressure jump across the surface $r = a + \zeta$ with the sum of its principal curvatures taken to first order in $\zeta$, for this $\zeta$. Then such constants $A$, $A'$ exist if and only if
+Then such constants $A$, $A'$ exist if and only if
 
 $$\sigma^2 = \frac{(n-1)\,n\,(n+1)\,(n+2)\,\gamma}{\big((n+1)\rho + n\rho'\big)a^3} .$$
 
