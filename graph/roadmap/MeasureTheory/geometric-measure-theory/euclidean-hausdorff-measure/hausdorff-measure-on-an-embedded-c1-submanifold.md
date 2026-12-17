@@ -1,0 +1,25 @@
+# Hausdorff measure on an embedded C¹ submanifold
+
+On an embedded $C^1$ submanifold of Euclidean space, the normalized Hausdorff measure of the submanifold's dimension is its volume measure: in a local parametrization $\psi$ it has the density $\sqrt{\det(\partial_i \psi \cdot \partial_j \psi)}$ with respect to Lebesgue measure.
+
+Let $n \ge 1$ and $k \ge 0$ be integers, and let $M \subseteq \mathbb R^{n+k}$ be an $n$-dimensional embedded $C^1$ submanifold: every point of $M$ lies in the image of a local parametrization, that is, an injective continuously differentiable map $\psi : V \to \mathbb R^{n+k}$ on an open set $V \subseteq \mathbb R^n$ whose derivative has rank $n$ at every point, such that $\psi(V) = W \cap M$ for some open set $W \subseteq \mathbb R^{n+k}$ and the inverse map $\psi(V) \to V$ is continuous. Write $\mathcal H^n$ for the normalized $n$-dimensional Hausdorff measure on $\mathbb R^{n+k}$. Then for every local parametrization $\psi$ of $M$ and every Borel set $A \subseteq \psi(V)$,
+
+$$\mathcal H^n(A) = \int_{\psi^{-1}(A)} \sqrt{\det\big(\partial_i \psi(\xi) \cdot \partial_j \psi(\xi)\big)_{i, j = 1}^{n}}\; d\xi,$$
+
+the integral being taken with respect to Lebesgue measure on $\mathbb R^n$. So $\mathcal H^n$, restricted to the Borel subsets of $M$, is the volume measure of $M$ for the metric $g_{ij} = \partial_i \psi \cdot \partial_j \psi$ that $M$ inherits from $\mathbb R^{n+k}$. For $n = 2$ and $k = 1$ it is the area measure of an embedded $C^1$ surface in $\mathbb R^3$.
+
+## Depends on
+
+- [Normalized Hausdorff measure](../../../Geometry/differential-geometry/differentiable-manifolds/riemannian-geometry/riemannian-volume/normalized-hausdorff-measure.md)
+- [Fréchet derivative at a point](../../../Analysis/calculus-in-normed-spaces/frechet-derivatives/derivative-at-a-point.md)
+- [Continuous differentiability on a set](../../../Analysis/calculus-in-normed-spaces/smooth-maps/continuous-differentiability-on-a-set.md)
+- [Determinant of a linear map](../../../LinearAlgebra/determinants-and-matrix-identities/determinants-of-linear-maps/determinant-of-a-linear-map/det.md)
+- [Bochner integral](../../integration/nonnegative-lebesgue-integral/lebesgue-integral/integral.md)
+
+## Proof depends on
+
+- [Area formula for locally Lipschitz maps](area-formula-for-locally-lipschitz-maps.md), applied to $\psi$, which is locally Lipschitz because it is continuously differentiable, on the set $\psi^{-1}(A)$, where $\psi$ is injective; its Jacobian $\sqrt{\det(D\psi^{\mathsf T} D\psi)}$ is the density above.
+
+## Sources
+
+- L. Simon, *Introduction to Geometric Measure Theory*, lecture notes, version of 5 March 2018 (© 2017, 2018), [Chapter 2, §3, Example 3.5(2), pp. 60–61](https://math.stanford.edu/~lms/ntu-gmt-text.pdf), which proves the identity by the area formula (Theorem 3.3, p. 57), with the local parametrizations ("local coordinate representations") of an embedded $C^q$ submanifold defined in §4, (4.1), p. 61, and the normalization of Hausdorff measure in Chapter 1, §2, equations (2.1)–(2.2), p. 11.
