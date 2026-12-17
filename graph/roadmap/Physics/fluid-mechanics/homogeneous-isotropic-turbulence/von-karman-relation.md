@@ -22,7 +22,7 @@ None.
 
 ## Remarks
 
-The source's claims beyond the statement above. The source applies the relation in the inertial range, where the [Kolmogorov 1941 hypotheses](kolmogorov-1941-hypotheses-on-the-inertial-range.md) lead it to expect structure functions proportional to $r^{2/3}$, and concludes that $S_{TT} = \frac43 S_{LL}$ there; the relation gives this ratio wherever $S_{LL}$ is exactly a constant multiple of $r^{2/3}$ on an interval. The source warns that the $r^{2/3}$ scaling is not exact, although it expects it to be a fair approximation (Section 6.3, p. 233).
+The source's claims beyond the statement above. The source applies the relation in the inertial range, taking the structure functions there to be proportional to $r^{2/3}$ as the [Kolmogorov 1941 hypotheses](kolmogorov-1941-hypotheses-on-the-inertial-range.md) lead it to expect, and concludes that $S_{TT} = \frac43 S_{LL}$ there. The source warns that the $r^{2/3}$ scaling is not exact, although it expects it to be a fair approximation (Section 6.3, p. 233).
 
 ## Sources
 
