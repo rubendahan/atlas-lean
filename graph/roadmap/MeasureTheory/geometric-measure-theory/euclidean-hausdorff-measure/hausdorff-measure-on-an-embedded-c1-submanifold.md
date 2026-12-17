@@ -15,11 +15,11 @@ the integral being the lower Lebesgue integral of a nonnegative function with re
 - [Continuous differentiability on a set](../../../Analysis/calculus-in-normed-spaces/smooth-maps/continuous-differentiability-on-a-set.md)
 - [Determinant of a linear map](../../../LinearAlgebra/determinants-and-matrix-identities/determinants-of-linear-maps/determinant-of-a-linear-map/det.md)
 - [Lower Lebesgue integral](../../integration/nonnegative-lebesgue-integral/lebesgue-integral/lintegral.md)
-- [Area formula for locally Lipschitz maps](area-formula-for-locally-lipschitz-maps.md): the result this page specializes; the order between the two new pages.
+- [Area formula for locally Lipschitz maps](area-formula-for-locally-lipschitz-maps.md): the proof applies it to $\psi$, which is Lipschitz on every closed ball contained in $V$ because its derivative is continuous, hence bounded, on such a ball, on the set $\psi^{-1}(A)$, where $\psi$ is injective; its Jacobian $\sqrt{\det(D\psi^{\mathsf T} D\psi)}$ is the density above.
 
 ## Proof depends on
 
-- [Area formula for locally Lipschitz maps](area-formula-for-locally-lipschitz-maps.md), applied to $\psi$, which is Lipschitz on every closed ball contained in $V$ because its derivative is continuous, hence bounded, on such a ball, on the set $\psi^{-1}(A)$, where $\psi$ is injective; its Jacobian $\sqrt{\det(D\psi^{\mathsf T} D\psi)}$ is the density above.
+None.
 
 ## Sources
 
