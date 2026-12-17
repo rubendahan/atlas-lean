@@ -1,8 +1,8 @@
-# Normal velocity components across an oblique shock satisfy the normal-shock conditions
+# Normal velocity components across an oblique jump satisfy the normal-shock conditions
 
-When mass crosses a steady oblique shock, the velocity component along the shock is the same on both sides, and the states formed with the normal velocity component satisfy the normal-shock jump conditions.
+When mass crosses a stationary line across which two states satisfy the oblique-shock jump conditions, the tangential velocity component is the same on both sides, and the states formed with the normal velocity component satisfy the normal-shock jump conditions. This holds for every oblique jump, and so for every oblique shock.
 
-**Theorem.** Let $\gamma > 1$ and $R > 0$, and let an upstream state $(\rho_1, u_1, v_1, p_1, T_1)$ and a downstream state $(\rho_2, u_2, v_2, p_2, T_2)$, with positive densities and pressures, satisfy the [oblique-shock jump conditions](oblique-shock-jump-conditions.md) for $\gamma$ and $R$, where $u_j$ is the normal and $v_j$ the tangential velocity component relative to the shock line. If the mass flux $\rho_1 u_1$ is nonzero (whether or not the two states differ), then
+**Theorem.** Let $\gamma > 1$ and $R > 0$, and let an upstream state $(\rho_1, u_1, v_1, p_1, T_1)$ and a downstream state $(\rho_2, u_2, v_2, p_2, T_2)$, with positive densities and pressures, satisfy the [oblique-shock jump conditions](oblique-shock-jump-conditions.md) for $\gamma$ and $R$, where $u_j$ is the normal and $v_j$ the tangential velocity component relative to the line. If the mass flux $\rho_1 u_1$ is nonzero (whether or not the two states differ), then
 
 1. the tangential velocity is continuous: $v_1 = v_2$;
 2. the states $(\rho_1, u_1, p_1, T_1)$ and $(\rho_2, u_2, p_2, T_2)$ satisfy the [normal-shock jump conditions](../perfect-gas-ports/is-normal-shock-jump.md) for $\gamma$ and $R$: the perfect-gas law on both sides, and equal values of $\rho u$, of $p + \rho u^2$ and of $\tfrac{\gamma R}{\gamma - 1} T + \tfrac12 u^2$ on the two sides.

@@ -8,7 +8,7 @@ For a fixed supersonic upstream flow, each positive deflection below the maximum
 2. if $\theta = \theta_{\max}(M_1)$, exactly one does, $\beta = \beta^*$;
 3. if $\theta > \theta_{\max}(M_1)$, none does.
 
-Each of these wave angles exceeds $\mu$. So, by [Deflection angle of an oblique shock](oblique-shock-deflection-angle.md), across each prescribed stationary straight line at that wave angle, with its normal and tangent chosen as there, the fixed upstream flow admits exactly one downstream state that satisfies the [oblique-shock jump conditions](oblique-shock-jump-conditions.md) and differs from it. That state is a shock whose deflection is $D(\beta)$, and by [Sign of the entropy change across an oblique shock](entropy-change-across-an-oblique-shock.md) the entropy rises across it.
+Each of these wave angles exceeds $\mu$. So, by [Deflection angle of an oblique shock](oblique-shock-deflection-angle.md), across each prescribed stationary straight line at that wave angle, with its normal and tangent chosen as there, the fixed upstream flow admits exactly one downstream state that satisfies the [oblique-shock jump conditions](oblique-shock-jump-conditions.md) and differs from it. By [Sign of the entropy change across an oblique jump discontinuity](entropy-change-across-an-oblique-shock.md) the entropy rises across that state, so it is a shock, and its deflection is $D(\beta)$.
 
 ## Remarks
 
@@ -20,13 +20,13 @@ The source's claims beyond the statement above. NACA Report 1135 reads off its s
 - [Oblique-shock jump conditions](oblique-shock-jump-conditions.md)
 - [Speed of sound in an ideal gas](../../waves-and-acoustics/sound-in-gases/speed-of-sound-in-an-ideal-gas.md)
 - [Deflection angle of an oblique shock](oblique-shock-deflection-angle.md)
-- [Sign of the entropy change across an oblique shock](entropy-change-across-an-oblique-shock.md)
+- [Sign of the entropy change across an oblique jump discontinuity](entropy-change-across-an-oblique-shock.md)
 
 ## Proof depends on
 
 - [Wave angle of maximum deflection of an oblique shock](wave-angle-of-maximum-deflection.md)
 - [Deflection angle of an oblique shock](oblique-shock-deflection-angle.md)
-- [Sign of the entropy change across an oblique shock](entropy-change-across-an-oblique-shock.md)
+- [Sign of the entropy change across an oblique jump discontinuity](entropy-change-across-an-oblique-shock.md)
 
 ## Sources
 

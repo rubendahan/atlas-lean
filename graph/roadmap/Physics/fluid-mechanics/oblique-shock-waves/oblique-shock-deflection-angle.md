@@ -14,7 +14,7 @@ $$
 r = \frac{(\gamma + 1)m}{(\gamma - 1)m + 2}, \qquad P = \frac{2\gamma m - (\gamma - 1)}{\gamma + 1} .
 $$
 
-1. Among the downstream states $(\rho_2, u_2, v_2, p_2, T_2)$ that satisfy the [oblique-shock jump conditions](oblique-shock-jump-conditions.md) with $(\rho_1, u_1, v_1, p_1, T_1)$ across this line, so with positive density and pressure, exactly one differs from $(\rho_1, u_1, v_1, p_1, T_1)$. It has a nonzero mass flux, so the line carries a shock. Its upstream normal Mach number $M_1\sin\beta$ exceeds one, so by [Sign of the entropy change across an oblique shock](entropy-change-across-an-oblique-shock.md) the entropy rises across it, as the entropy condition requires. The state is
+1. Among the downstream states $(\rho_2, u_2, v_2, p_2, T_2)$ that satisfy the [oblique-shock jump conditions](oblique-shock-jump-conditions.md) with $(\rho_1, u_1, v_1, p_1, T_1)$ across this line, so with positive density and pressure, exactly one differs from $(\rho_1, u_1, v_1, p_1, T_1)$. It has a nonzero mass flux, so the line carries an oblique jump. Its upstream normal Mach number $M_1\sin\beta$ exceeds one, so by [Sign of the entropy change across an oblique jump discontinuity](entropy-change-across-an-oblique-shock.md) the entropy rises across it: the jump meets the entropy condition, so it is a shock. The state is
 
     $$
     \rho_2 = r\rho_1, \qquad u_2 = u_1/r, \qquad v_2 = v_1, \qquad p_2 = P p_1, \qquad T_2 = (P/r)\,T_1 .
@@ -32,15 +32,15 @@ $$
 
 - [Oblique-shock jump conditions](oblique-shock-jump-conditions.md)
 - [Speed of sound in an ideal gas](../../waves-and-acoustics/sound-in-gases/speed-of-sound-in-an-ideal-gas.md)
-- [Sign of the entropy change across an oblique shock](entropy-change-across-an-oblique-shock.md)
+- [Sign of the entropy change across an oblique jump discontinuity](entropy-change-across-an-oblique-shock.md)
 
 ## Proof depends on
 
-- [Normal velocity components across an oblique shock satisfy the normal-shock conditions](oblique-shock-reduces-to-a-normal-shock.md)
+- [Normal velocity components across an oblique jump satisfy the normal-shock conditions](oblique-shock-reduces-to-a-normal-shock.md)
 - [Classification of normal-shock branches](../perfect-gas-ports/normal-shock-classification.md)
 - [Distinct branch of the normal-shock jump conditions](../perfect-gas-ports/is-normal-shock-jump-distinct.md)
 - [The distinct branch is physical only above the pressure-positivity threshold](../perfect-gas-ports/is-normal-shock-jump-distinct-pos-iff.md)
-- [Sign of the entropy change across an oblique shock](entropy-change-across-an-oblique-shock.md)
+- [Sign of the entropy change across an oblique jump discontinuity](entropy-change-across-an-oblique-shock.md)
 
 ## Sources
 
