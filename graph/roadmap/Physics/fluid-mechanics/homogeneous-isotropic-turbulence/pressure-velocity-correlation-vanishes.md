@@ -14,6 +14,7 @@ Then $B \equiv 0$: $\langle u_i(\mathbf x_1)\,P(\mathbf x_2)\rangle = 0$ for all
 ## Depends on
 
 - [Probability measure](../../../Probability/foundations/probability-measures/is-probability-measure.md)
+- [Expected value of a random variable](../../../Probability/foundations/laws-of-random-variables-and-identical-distribut/expectation/expectation-random-variable.md)
 - [Divergence](../../../Analysis/partial-differential-equations/singularity-formation-for-the-euler-equations/div.md)
 
 ## Proof depends on
