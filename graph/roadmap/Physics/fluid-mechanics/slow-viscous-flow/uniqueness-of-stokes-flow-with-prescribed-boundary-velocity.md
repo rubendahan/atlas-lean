@@ -11,6 +11,7 @@ where the Laplacian $\Delta$ acts on each component. If $u_1 = u_2$ on $\partial
 ## Depends on
 
 - [Laplacian on a vector space as a sum of second directional derivatives](../../../Geometry/differential-geometry/differentiable-manifolds/riemannian-geometry/spectral-geometry/laplace-beltrami-operator/laplacian-vector-space.md)
+- [Divergence of a vector field](../../../Probability/stochastic-calculus/fokker-planck-equation/divergence.md)
 
 ## Proof depends on
 
@@ -19,7 +20,7 @@ where the Laplacian $\Delta$ acts on each component. If $u_1 = u_2$ on $\partial
 
 ## Remarks
 
-The source's claims beyond the statement above. Tong proves the uniqueness in the way one proves it for the Laplace equation: he integrates the difference of the two velocities against the difference of the two momentum equations (Section 3.4.2, p. 83). He also asserts that the flow of [Stokes flow past a sphere](../stokes-settling-velocity/stokes-flow-past-a-sphere.md) is the only flow with its boundary conditions (p. 83); the statement above covers bounded regions only. Lamb derives the uniqueness from the minimum-dissipation property of [Helmholtz's minimum-dissipation theorem](../stokes-settling-velocity/helmholtz-minimum-dissipation-theorem.md), attributes it to Helmholtz, and admits extraneous forces derived from a single-valued potential (Art. 344, p. 618). Following Korteweg, he adds a statement about unsteady slow motion, in which the terms quadratic in the velocity are neglected but its rate of change is kept: if the boundary velocities are held fixed and every extraneous force is the gradient of a single-valued function, the dissipation keeps decreasing until the motion becomes steady, so the steady motion is both unique and stable (Eqs. (10)–(12), pp. 618–619).
+The source's claims beyond the statement above. Tong proves the uniqueness in the way one proves it for the Laplace equation: he integrates the difference of the two velocities against the difference of the two momentum equations (Section 3.4.2, p. 83). He also asserts that the flow of [Stokes flow past a sphere](../stokes-settling-velocity/stokes-flow-past-a-sphere.md) is the only flow with its boundary conditions (p. 83); the statement above covers bounded regions only. Lamb derives the uniqueness from the minimum-dissipation property of [Helmholtz's minimum-dissipation theorem](../stokes-settling-velocity/helmholtz-minimum-dissipation-theorem.md), attributes it to Helmholtz, and admits extraneous forces derived from a single-valued potential (Art. 344, p. 618). Following Korteweg, he adds a statement about unsteady slow motion, in which the terms quadratic in the velocity are neglected but its rate of change is kept: if the boundary velocities are held fixed and every extraneous force is the gradient of a single-valued function, the dissipation decreases as long as the velocity still changes in time, and Lamb concludes that the motion tends to the steady one, which is therefore both unique and stable (Eqs. (10)–(12), pp. 618–619).
 
 ## Sources
 

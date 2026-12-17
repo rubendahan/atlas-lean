@@ -11,6 +11,7 @@ where $\Delta = \partial^2/\partial x^2 + \partial^2/\partial y^2$ acts on each 
 ## Depends on
 
 - [Laplacian on a vector space as a sum of second directional derivatives](../../../Geometry/differential-geometry/differentiable-manifolds/riemannian-geometry/spectral-geometry/laplace-beltrami-operator/laplacian-vector-space.md)
+- [Divergence of a vector field](../../../Probability/stochastic-calculus/fokker-planck-equation/divergence.md)
 
 ## Proof depends on
 

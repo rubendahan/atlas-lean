@@ -25,7 +25,8 @@ with the pressure $P(x, y)$ independent of $z$. Then:
 
 ## Proof depends on
 
-- [Work of a conservative force equals the potential decrease](../../classical-mechanics/particles-and-oscillations/work-of-a-conservative-force/conservative-force-work-eq-potential-dec.md): applied to $\phi_z$ on each $C^1$ piece of $\gamma$.
+- [Chain rule for Jacobian matrices](../../../Analysis/real-functions/multivariable-calculus/jacobian-matrix/jacobian-matrix-comp.md): on each $C^1$ piece of $\gamma$, the derivative of $t \mapsto \phi_z(\gamma(t))$ is $\nabla\phi_z(\gamma(t))\cdot\gamma'(t)$, since $\phi_z$ is differentiable at every point of the open set $\Omega$.
+- [Integral of a derivative on an ordered interval](../../../Analysis/real-functions/integration/integral-of-a-derivative-on-an-ordered-interval.md): the integral over each piece is the change of $\phi_z$ between its ends, and these changes add up to zero around the closed curve.
 
 ## Remarks
 
