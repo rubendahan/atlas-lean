@@ -2,19 +2,17 @@
 
 A drop of liquid, or a bubble, held spherical by surface tension oscillates about that shape when disturbed. In the linearised theory each deformation by a spherical harmonic of degree $n \ge 2$ is a normal mode of oscillation, with a frequency fixed by the surface tension, the radius and the inertia of the fluids inside and outside.
 
-Let $a > 0$, $\gamma > 0$ and $\rho, \rho' \ge 0$ with $\rho + \rho' > 0$. In the base state, an inviscid incompressible fluid of density $\rho$ fills the ball $|x| < a$ in $\mathbb R^3$ and another of density $\rho'$ fills $|x| > a$, both at rest and without gravity; the sphere $|x| = a$ carries surface tension $\gamma$, and the uniform pressures $p_0$ inside and $p_0'$ outside satisfy $p_0 - p_0' = 2\gamma/a$. Write $x = r\theta$ with $r = |x|$ and $\theta$ in the unit sphere $S^2$. A linearised irrotational disturbance consists of the interface $r = a + \zeta(\theta, t)$, velocity potentials $\phi(x, t)$ for $r < a$ and $\phi'(x, t)$ for $r > a$, and the pressures $p = p_0 - \rho\,\partial\phi/\partial t$ and $p' = p_0' - \rho'\,\partial\phi'/\partial t$, subject to
+Let $a > 0$, $\gamma > 0$ and $\rho, \rho' \ge 0$ with $\rho + \rho' > 0$. In the base state, an inviscid incompressible fluid of density $\rho$ fills the ball $|x| < a$ in $\mathbb R^3$ and another of density $\rho'$ fills $|x| > a$, both at rest and without gravity; the sphere $|x| = a$ carries surface tension $\gamma$, and the uniform pressures $p_0$ inside and $p_0'$ outside satisfy $p_0 - p_0' = 2\gamma/a$. Write $x = r\theta$ with $r = |x|$ and $\theta$ in the unit sphere $S^2$. Let $n \ge 2$ be an integer and $Y$ a real [spherical harmonic](../../../Analysis/harmonic-analysis/spherical-harmonics/README.md) of degree $n$, the restriction to $S^2$ of a real harmonic homogeneous polynomial of degree $n$ in three variables, with $Y \not\equiv 0$. Let $\sigma \ge 0$ and $\varepsilon \in \mathbb R$ be such that $\zeta = Y(\theta)\sin(\sigma t + \varepsilon)$ is not identically zero. A linearised irrotational disturbance of this shape consists of the interface $r = a + \zeta(\theta, t)$, the velocity potentials
+
+$$\phi = A\,r^nY(\theta)\cos(\sigma t + \varepsilon) \ (r < a), \qquad \phi' = A'\,r^{-n-1}Y(\theta)\cos(\sigma t + \varepsilon) \ (r > a)$$
+
+for real constants $A$, $A'$, with velocity $\nabla\phi$ inside and $\nabla\phi'$ outside, and the pressures $p = p_0 - \rho\,\partial\phi/\partial t$ and $p' = p_0' - \rho'\,\partial\phi'/\partial t$. It solves the linearised problem when
 
 $$\Delta\phi = 0 \ (r < a), \qquad \Delta\phi' = 0 \ (r > a), \qquad \phi' \to 0 \ (r \to \infty),$$
 
-$$\frac{\partial\zeta}{\partial t} = \frac{\partial\phi}{\partial r} = \frac{\partial\phi'}{\partial r} \quad (r = a), \qquad p - p' = \gamma\Big(\frac2a - \frac{2\zeta + \Delta_S\zeta}{a^2}\Big) \quad (r = a),$$
+$$\frac{\partial\zeta}{\partial t} = \frac{\partial\phi}{\partial r} = \frac{\partial\phi'}{\partial r} \quad (r = a), \qquad p - p' = \gamma\Big(\frac2a + \frac{(n-1)(n+2)}{a^2}\,\zeta\Big) \quad (r = a),$$
 
-where $\Delta_S$ is the Laplacian of the unit sphere, acting on $\theta$, as on [spherical harmonics on the round sphere](../../../Analysis/harmonic-analysis/spherical-harmonics/README.md).
-
-Let $n \ge 2$ be an integer and $Y$ a real spherical harmonic of degree $n$, the restriction to $S^2$ of a real harmonic homogeneous polynomial of degree $n$ in three variables, with $Y \not\equiv 0$. Let $\sigma \ge 0$ and $\varepsilon \in \mathbb R$ be such that $\zeta = Y(\theta)\sin(\sigma t + \varepsilon)$ is not identically zero. Then the problem has a solution with this $\zeta$ and with potentials
-
-$$\phi = A\,r^nY(\theta)\cos(\sigma t + \varepsilon), \qquad \phi' = A'\,r^{-n-1}Y(\theta)\cos(\sigma t + \varepsilon)$$
-
-for some real constants $A$, $A'$ if and only if
+the last condition being the pressure jump across the surface $r = a + \zeta$ with the sum of its principal curvatures taken to first order in $\zeta$, for this $\zeta$. Then such constants $A$, $A'$ exist if and only if
 
 $$\sigma^2 = \frac{(n-1)\,n\,(n+1)\,(n+2)\,\gamma}{\big((n+1)\rho + n\rho'\big)a^3} .$$
 
