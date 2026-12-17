@@ -1,6 +1,6 @@
 # Kolmogorov's four-fifths law
 
-If the longitudinal forcing term of the von Kármán–Howarth equation is a constant $\frac23\epsilon$ over a range of separations, then in statistically steady homogeneous isotropic turbulence the longitudinal third-order structure function equals $-\frac45\epsilon r$ plus a viscous correction on that range; in the source's white-noise model of the force, $\epsilon$ is the power injected per unit mass.
+If, in statistically steady homogeneous isotropic turbulence, the longitudinal forcing term of the von Kármán–Howarth equation is a constant $\frac23\epsilon$ at all separations $0 < r \le \ell$, and the longitudinal second- and third-order structure functions tend to $0$ as $r \to 0$, then the longitudinal third-order structure function equals $-\frac45\epsilon r$ plus a viscous correction for $0 < r \le \ell$; in the source's white-noise model of the force, $\epsilon$ is the power injected per unit mass.
 
 Let $J$, $u$, $\nu$ and $\epsilon_{ij}$ satisfy the hypotheses of the [von Kármán–Howarth equation](von-karman-howarth-equation.md), with kinetic energy per unit mass $E(t)$, longitudinal second- and third-order structure functions $S_{LL}(r; t)$ and $S_{LLL}(r; t)$, and $\epsilon_{LL}(\mathbf r) = \hat r_i\hat r_j\,\epsilon_{ij}(\mathbf r)$. Fix $t \in J$, $\ell > 0$ and $\epsilon \in \mathbb R$, and suppose that:
 

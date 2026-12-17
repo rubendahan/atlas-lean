@@ -2,7 +2,7 @@
 
 The statistics of a turbulent velocity field with no mean flow, at second and third order, are described by its two-point and triple velocity correlations and by the moments of its velocity differences, the structure functions; the components along and across the separation of the two points are the longitudinal and transverse functions.
 
-Let $u(\mathbf x) = (u_1(\mathbf x), u_2(\mathbf x), u_3(\mathbf x))$, $\mathbf x \in \mathbb R^3$, be a random velocity field on $\mathbb R^3$ at a fixed time: a family of random vectors on one probability space, with average (expectation) $\langle\cdot\rangle$, such that $\langle|u(\mathbf x)|^3\rangle < \infty$ for every $\mathbf x$. Indices run over $\{1, 2, 3\}$ and repeated indices are summed. Call $u$ *homogeneous and isotropic* (up to third order) if $\langle u(\mathbf x)\rangle = 0$ for every $\mathbf x$ and there are functions $C_{ij}, C_{ij,k} : \mathbb R^3 \to \mathbb R$ such that:
+Let $u(\mathbf x) = (u_1(\mathbf x), u_2(\mathbf x), u_3(\mathbf x))$, $\mathbf x \in \mathbb R^3$, be a random velocity field on $\mathbb R^3$ at a fixed time: a family of random vectors on one probability space, with average (expectation) $\langle\cdot\rangle$, such that $\langle|u(\mathbf x)|^3\rangle < \infty$ for every $\mathbf x$. Indices run over $\{1, 2, 3\}$ and repeated indices are summed. Call $u$ *homogeneous and isotropic* (in the sense used here: for its moments of order at most three that involve at most two locations) if $\langle u(\mathbf x)\rangle = 0$ for every $\mathbf x$ and there are functions $C_{ij}, C_{ij,k} : \mathbb R^3 \to \mathbb R$ such that:
 
 - (homogeneity) for all $\mathbf x_1, \mathbf x_2 \in \mathbb R^3$, with $\mathbf r = \mathbf x_1 - \mathbf x_2$,
 
@@ -27,7 +27,7 @@ $C_{ij}$ is the *two-point velocity correlation* and $C_{ij,k}$ the *triple velo
 
     the longitudinal and transverse structure functions $S_{LL}(\mathbf r) = \hat r_i\hat r_j\,S_{ij}(\mathbf r)$ and $S_{TT}(\mathbf r) = \frac12(\delta_{ij} - \hat r_i\hat r_j)\,S_{ij}(\mathbf r)$, and the *longitudinal third-order structure function* $S_{LLL}(\mathbf r) = \hat r_i\hat r_j\hat r_k\,S_{ijk}(\mathbf r)$.
 
-For a field that also depends on time $t$, all these functions are taken at each fixed $t$ and written $C_{ij}(\mathbf r; t)$, $E(t)$, and so on. By [Isotropic form of the two-point velocity correlation](isotropic-form-of-the-two-point-velocity-correlation.md), the longitudinal and transverse functions depend on $\mathbf r$ only through $r$, and they are the coefficients of the decomposition of $C_{ij}$ and $S_{ij}$ along and across $\hat{\mathbf r}$.
+For a field that also depends on time $t$, all these functions are taken at each fixed $t$ and written $C_{ij}(\mathbf r; t)$, $E(t)$, and so on. By [Isotropic form of the two-point velocity correlation](isotropic-form-of-the-two-point-velocity-correlation.md), $C_{LL}$, $C_{TT}$, $S_{LL}$ and $S_{TT}$ depend on $\mathbf r$ only through $r$, and they are the coefficients of the decomposition of $C_{ij}$ and $S_{ij}$ along and across $\hat{\mathbf r}$. For a triple correlation that satisfies the regularity and incompressibility conditions of [Isotropic form of the triple velocity correlation](isotropic-form-of-the-triple-velocity-correlation.md), that page gives $S_{LLL}(\mathbf r) = 12A(r)$, so $S_{LLL}$ too is a function of $r$ alone, written $S_{LLL}(r)$.
 
 ## Depends on
 

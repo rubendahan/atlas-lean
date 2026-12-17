@@ -2,7 +2,7 @@
 
 In homogeneous isotropic turbulence of an incompressible fluid, the evolution equation of the two-point velocity correlation, contracted along the separation, becomes one equation that ties the time derivative of the longitudinal second-order structure function to the longitudinal third-order structure function, the longitudinal forcing correlation and viscous diffusion.
 
-Let $\nu > 0$, let $\epsilon_{ij} : \mathbb R^3 \to \mathbb R$ ($i, j = 1, 2, 3$) be functions, let $J \subseteq \mathbb R$ be an open interval of times, and for each $t \in J$ let $u(\cdot, t)$ be a homogeneous and isotropic random velocity field in the sense of [Velocity correlation and structure functions of homogeneous isotropic turbulence](velocity-correlation-and-structure-functions.md), with two-point correlation $C_{ij}(\mathbf r; t)$, triple correlation $C_{ij,k}(\mathbf r; t)$, kinetic energy per unit mass $E(t)$, longitudinal structure function $S_{LL}(r; t)$ and longitudinal third-order structure function $S_{LLL}(r; t)$. Suppose that:
+Let $\nu > 0$, let $\epsilon_{ij} : \mathbb R^3 \to \mathbb R$ ($i, j = 1, 2, 3$) be functions, let $J \subseteq \mathbb R$ be an open interval of times, and for each $t \in J$ let $u(\cdot, t)$ be a homogeneous and isotropic random velocity field in the sense of [Velocity correlation and structure functions of homogeneous isotropic turbulence](velocity-correlation-and-structure-functions.md), with two-point correlation $C_{ij}(\mathbf r; t)$, triple correlation $C_{ij,k}(\mathbf r; t)$, kinetic energy per unit mass $E(t)$, longitudinal structure function $S_{LL}(r; t)$ and longitudinal third-order structure function $S_{LLL}(r; t)$ (functions of $r = |\mathbf r|$ by [Isotropic form of the two-point velocity correlation](isotropic-form-of-the-two-point-velocity-correlation.md) and, under hypotheses 1 and 2, [Isotropic form of the triple velocity correlation](isotropic-form-of-the-triple-velocity-correlation.md)). Suppose that:
 
 1. (regularity) $C_{ij}(\mathbf r; \cdot)$ is continuously differentiable on $J$ for every $\mathbf r \in \mathbb R^3$; for every $t \in J$, $C_{ij}(\cdot\,; t)$ is twice continuously differentiable on $\mathbb R^3 \setminus \{0\}$, and $C_{ij,k}(\cdot\,; t)$ is continuously differentiable on $\mathbb R^3 \setminus \{0\}$ and bounded on $\{\mathbf r : 0 < |\mathbf r| < \delta\}$ for some $\delta > 0$;
 2. (incompressibility) for every $t \in J$ and all $i, j$, the vector fields $\mathbf r \mapsto (C_{1j}, C_{2j}, C_{3j})(\mathbf r; t)$ and $\mathbf r \mapsto (C_{ij,1}, C_{ij,2}, C_{ij,3})(\mathbf r; t)$ have zero [divergence](../../../Analysis/partial-differential-equations/singularity-formation-for-the-euler-equations/div.md) on $\mathbb R^3 \setminus \{0\}$, which is the form $\nabla\cdot u = 0$ takes for the correlations when the derivatives may be taken inside the average;
@@ -19,14 +19,14 @@ where $S_{LL}$, $S_{LLL}$ and their derivatives are evaluated at $(r; t)$ and $E
 ## Depends on
 
 - [Velocity correlation and structure functions of homogeneous isotropic turbulence](velocity-correlation-and-structure-functions.md)
+- [Isotropic form of the two-point velocity correlation](isotropic-form-of-the-two-point-velocity-correlation.md)
+- [Isotropic form of the triple velocity correlation](isotropic-form-of-the-triple-velocity-correlation.md)
 - [Divergence](../../../Analysis/partial-differential-equations/singularity-formation-for-the-euler-equations/div.md)
 - [The Laplacian on a vector space is the flat Laplacian at twice-differentiable points](../../../Geometry/differential-geometry/differentiable-manifolds/riemannian-geometry/spectral-geometry/laplace-beltrami-operator/laplacian-vector-space-eq-laplacian.md)
 
 ## Proof depends on
 
-- [Isotropic form of the two-point velocity correlation](isotropic-form-of-the-two-point-velocity-correlation.md)
 - [Von Kármán relation between the longitudinal and transverse correlations](von-karman-relation.md)
-- [Isotropic form of the triple velocity correlation](isotropic-form-of-the-triple-velocity-correlation.md)
 
 ## Remarks
 
