@@ -19,6 +19,8 @@ $$S_{LLL}(r; t) = -\frac45\,\epsilon\,r + 6\nu\,\frac{\partial S_{LL}}{\partial 
 ## Proof depends on
 
 - [Integral of a derivative on an ordered interval](../../../Analysis/real-functions/integration/integral-of-a-derivative-on-an-ordered-interval.md)
+- [Derivatives and integrals of power laws](../../../Analysis/real-functions/integration/elementary-derivatives-and-integrals/has-deriv-at-and-integral-power-law.md)
+- [Monotonicity of the integral of integrable functions](../../../MeasureTheory/integration/nonnegative-lebesgue-integral/lebesgue-integral/integral-mono.md)
 
 ## Remarks
 
