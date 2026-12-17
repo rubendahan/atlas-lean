@@ -17,12 +17,13 @@ that is, $u_i = G_{ij}F_j$, summing over $j$, with the Stokeslet tensor $G_{ij}(
 
     $$\mu\,\Delta u - \nabla p = -F\,\delta_0, \qquad \nabla\cdot u = 0,$$
 
-    where $\delta_0$ is the Dirac mass at the origin: $(u, p)$ is the Stokes flow driven by a point force $F$ acting on the fluid at $0$.
+    where $u$ and $p$ act on test functions $\varphi \in C_c^\infty(\mathbb R^3)$ by integration, so that their values at the origin are immaterial, and $\delta_0$ is the Dirac mass at the origin, $\delta_0(\varphi) = \varphi(0)$, restricted to compactly supported test functions: $(u, p)$ is the Stokes flow driven by a point force $F$ acting on the fluid at $0$.
 
 ## Depends on
 
 - [Laplacian on a vector space as a sum of second directional derivatives](../../../Geometry/differential-geometry/differentiable-manifolds/riemannian-geometry/spectral-geometry/laplace-beltrami-operator/laplacian-vector-space.md)
 - [Action of a differential operator on distributions](../../../Analysis/distributions/distributional-derivatives/action-of-a-differential-operator-on-distributions.md)
+- [Delta distribution](../../../Analysis/distributions/tempered-distributions/definitions-and-examples/delta-distribution.md): restricted to compactly supported test functions.
 
 ## Proof depends on
 
