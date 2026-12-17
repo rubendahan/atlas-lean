@@ -16,10 +16,12 @@ Then $B \equiv 0$: $\langle u_i(\mathbf x_1)\,P(\mathbf x_2)\rangle = 0$ for all
 - [Probability measure](../../../Probability/foundations/probability-measures/is-probability-measure.md)
 - [Expected value of a random variable](../../../Probability/foundations/laws-of-random-variables-and-identical-distribut/expectation/expectation-random-variable.md)
 - [Divergence](../../../Analysis/partial-differential-equations/singularity-formation-for-the-euler-equations/div.md)
+- [Continuous differentiability on a set](../../../Analysis/calculus-in-normed-spaces/smooth-maps/continuous-differentiability-on-a-set.md)
 
 ## Proof depends on
 
 - [Integral of a derivative on an ordered interval](../../../Analysis/real-functions/integration/integral-of-a-derivative-on-an-ordered-interval.md)
+- [Derivative of a product of functions with values in a normed algebra](../../../Analysis/calculus-in-normed-spaces/frechet-derivatives/derivative-of-a-product-in-a-normed-algebra.md)
 
 ## Remarks
 

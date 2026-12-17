@@ -15,10 +15,11 @@ $$C_{TT}(r) = C_{LL}(r) + \frac r2\,C_{LL}'(r), \qquad S_{TT}(r) = S_{LL}(r) + \
 - [Velocity correlation and structure functions of homogeneous isotropic turbulence](velocity-correlation-and-structure-functions.md)
 - [Isotropic form of the two-point velocity correlation](isotropic-form-of-the-two-point-velocity-correlation.md)
 - [Divergence](../../../Analysis/partial-differential-equations/singularity-formation-for-the-euler-equations/div.md)
+- [Continuous differentiability on a set](../../../Analysis/calculus-in-normed-spaces/smooth-maps/continuous-differentiability-on-a-set.md)
 
 ## Proof depends on
 
-None.
+- [Derivative of a product of functions with values in a normed algebra](../../../Analysis/calculus-in-normed-spaces/frechet-derivatives/derivative-of-a-product-in-a-normed-algebra.md)
 
 ## Remarks
 
