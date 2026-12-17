@@ -1128,7 +1128,9 @@
      {"slug": "flight-and-spaceflight", "title": "Flight mechanics and spaceflight", "description": "Motion of aircraft and spacecraft: aircraft performance, six-degree-of-freedom flight dynamics with trim and linearization, rocket and electric propulsion, ballistic atmospheric entry, spacecraft attitude with reaction wheels, and mission resource ledgers."}
     ]},
     {"slug": "elasticity-and-structures", "title": "Elasticity and structural mechanics", "description": "Linear elasticity and the mechanics of structures: Cauchy stress, small strain and Mohr's circle, isotropic elastic energy, Euler–Bernoulli beams and their vibration modes, the stiffness method for beams and frames, trusses and their load envelopes, plastic collapse of beams, rigid footings on elastic foundations, the compliance of an end-loaded bar and its design sensitivity, and fracture under linear elastic fracture mechanics. Fatigue crack growth, Palmgren–Miner damage, margins of safety, damage lifetimes and shaft sizing are under [fracture, fatigue damage and failure margins](../../Probability/nonparametric-survival/reliability-and-monitoring/fracture-fatigue-damage-and-failure-margins/README.md) in Nonparametric statistics and survival analysis.", "msc": ["74B05", "74A10", "74K10", "74H45", "74R10"], "subfields": []},
-    {"slug": "fluid-mechanics", "title": "Fluid mechanics", "description": "Hydrostatics and elementary fluid dynamics: hydrostatic pressure and buoyancy, Bernoulli's theorem, Stokes settling, and continuum models of traffic flow with their shocks. Rotating and stratified flows of the ocean and atmosphere, water waves and open-channel hydraulics are under Earth Science.", "msc": ["76A02", "76D07", "76A30", "35L65"], "subfields": []},
+    {"slug": "fluid-mechanics", "title": "Fluid mechanics", "description": "Hydrostatics and elementary fluid dynamics: hydrostatic pressure and buoyancy, Bernoulli's theorem, Stokes settling, and continuum models of traffic flow with their shocks. Rotating and stratified flows of the ocean and atmosphere, water waves and open-channel hydraulics are under Earth Science.", "msc": ["76A02", "76D07", "76A30", "35L65"], "subfields": [
+     {"slug": "slow-viscous-flow", "title": "Slow viscous flow", "description": "Flows of viscous fluids in which inertia is negligible: the Stokes equations and their solutions, Stokes drag and settling, and the lubrication approximation for thin films."}
+    ]},
     {
       "slug": "free-boundary-water-waves",
       "title": "Free-boundary water waves",
@@ -23773,7 +23775,7 @@
   "MathlibExt/Physics/FringeVisibility": {"to": "Physics/waves-and-acoustics", "title": "Two-path interference"},
   "MathlibExt/Physics/GrayAtmosphereEddington": {"to": "Physics/astrophysics", "title": "Radiation and observation"},
   "MathlibExt/Physics/HydrogenGroundStateUncertainty": {"to": "Physics/atomic-and-quantum-physics", "title": "Uncertainty estimate of the hydrogen ground state"},
-  "MathlibExt/Physics/ReynoldsLubrication": {"to": "Physics/fluid-mechanics", "title": "Thin-film lubrication"},
+  "MathlibExt/Physics/ReynoldsLubrication": {"to": "Physics/fluid-mechanics/slow-viscous-flow", "title": "Thin-film lubrication"},
   "MathlibExt/Probability/AdditiveNoiseModelIdentifiability": {"to": "ComputerScience/machine-learning/probabilistic-graphical-models", "title": "Additive noise models and causal identifiability"},
   "MathlibExt/Probability/AffineMeansVariances": {"to": "Probability/moments", "title": "Means and variances under affine change of scale"},
   "MathlibExt/Probability/AntitheticSampling": {"to": "ComputerScience/randomized-algorithms", "title": "Monte Carlo estimation"},
@@ -25909,7 +25911,7 @@
   "PhyslibExt/EarthScience/SphericalCoordinates": {"to": "EarthScience/geophysical-data-and-inversion", "title": "Earth coordinates on the sphere"},
   "PhyslibExt/EarthScience/StaticStability": {"to": "EarthScience/atmosphere-and-climate", "title": "Static stability of a dry atmosphere"},
   "PhyslibExt/EarthScience/Stoichiometry": {"to": "Chemistry/chemical-kinetics", "title": "Conservation laws of reaction networks"},
-  "PhyslibExt/EarthScience/StokesSettling": {"to": "Physics/fluid-mechanics", "title": "Stokes settling velocity"},
+  "PhyslibExt/EarthScience/StokesSettling": {"to": "Physics/fluid-mechanics/slow-viscous-flow", "title": "Stokes settling velocity"},
   "PhyslibExt/EarthScience/StorageCapacity": {"to": "EarthScience/hydrology-and-surface-processes", "title": "Reservoir storage capacity by the sequent-peak method"},
   "PhyslibExt/EarthScience/StorageDeficitWalk": {"to": "EarthScience/hydrology-and-surface-processes", "title": "Reservoir storage capacity by the sequent-peak method"},
   "PhyslibExt/EarthScience/StratigraphicHiatus": {"to": "EarthScience/geochronology-and-stratigraphy", "title": "Stratigraphic hiatus"},
@@ -33222,7 +33224,7 @@
   "MathlibExt/Physics/SchottkyShotNoise": {"to": "Physics/quantities-and-measurement", "title": "Noise and phase-sensitive detection"},
   "MathlibExt/Physics/SchwarzschildCriterion": {"to": "Physics/astrophysics", "title": "Stellar energy transport"},
   "MathlibExt/Physics/SpinExchangeIdentity": {"to": "Physics/quantum-theory-and-statistics", "title": "Uncertainty and exchange"},
-  "MathlibExt/Physics/StokesFlowSphere": {"to": "Physics/fluid-mechanics", "title": "Stokes settling velocity"},
+  "MathlibExt/Physics/StokesFlowSphere": {"to": "Physics/fluid-mechanics/slow-viscous-flow", "title": "Stokes settling velocity"},
   "MathlibExt/Physics/TriadAttitude": {"to": "Physics/classical-mechanics/flight-and-spaceflight", "title": "Spacecraft attitude and reaction wheels"},
   "MathlibExt/Physics/TwistorIncidenceMemProjTwistorIffTwistorForm": {"to": "Physics/relativity-and-mathematical-physics", "title": "Twistor geometry"},
   "MathlibExt/Physics/TwistorIncidenceTwistorIncidentSmulIffAndProjTwistorIncident": {"to": "Physics/relativity-and-mathematical-physics", "title": "Twistor geometry"},
