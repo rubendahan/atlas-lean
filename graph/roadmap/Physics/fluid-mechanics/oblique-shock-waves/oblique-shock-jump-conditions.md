@@ -14,7 +14,7 @@ These are conservation laws only, and they also hold for equal states. The pages
 
 - When the mass flux $\rho_1 u_1$ is zero, no gas crosses the line. If the two states then differ, the line is a contact discontinuity.
 - When the mass flux is nonzero and the two states differ, the line is a jump discontinuity that satisfies the jump conditions, called an oblique jump below.
-- An oblique jump is a shock, in the sense of the sources, when it also satisfies the entropy condition: it does not lower the [specific entropy](../perfect-gas-ports/specific-entropy-change.md). The jump conditions alone do not impose this, and some oblique jumps lower the entropy and are rejected.
+- An oblique jump is a shock, in the sense of the sources, when it also satisfies the entropy condition: it does not lower the [specific entropy](../perfect-gas-ports/specific-entropy-change.md). The jump conditions alone do not impose it; [Sign of the entropy change across an oblique jump discontinuity](entropy-change-across-an-oblique-shock.md) says which oblique jumps meet it.
 
 ## Depends on
 
