@@ -18,6 +18,7 @@ $$\int_{\Omega} (\nabla \cdot X)(x)\, dx = \int_{\partial \Omega} X(x) \cdot \nu
 ## Proof depends on
 
 - [Implicit function theorem](implicit-function-theorem.md): near each boundary point, after relabelling the coordinates, $\Omega$ lies on one side of the graph of a $C^1$ function $h$ of the other two coordinates, as in the local graph representation of the source.
+- [Heine–Borel theorem](../../../Topology/metric-spaces/heine-borel.md): $\overline{\Omega}$ is closed and bounded, hence compact, so finitely many of the neighbourhoods below, with $\Omega$, cover it.
 - [Smooth partitions of unity subordinate to a finite open cover](../../distributions/test-function-partition-of-unity.md): for a finite open cover of the compact set $\overline{\Omega}$ by such neighbourhoods and $\Omega$ itself, it splits $X$ on $\overline{\Omega}$ into finitely many $C^1$ fields, each supported in one set of the cover.
 - [Scalar multiplication of continuously differentiable maps on sets](../../calculus-in-normed-spaces/smooth-maps/scalar-multiplication-on-sets.md): each piece $\varphi_i X$ is continuously differentiable on $G$.
 - [Product rule for partial derivatives](../../../Probability/stochastic-calculus/fokker-planck-equation/pderiv-mul.md): each piece satisfies $\nabla \cdot (\varphi_i X) = \nabla \varphi_i \cdot X + \varphi_i\, \nabla \cdot X$, and the divergences of the pieces add up to $\nabla \cdot X$ on $\overline{\Omega}$.
