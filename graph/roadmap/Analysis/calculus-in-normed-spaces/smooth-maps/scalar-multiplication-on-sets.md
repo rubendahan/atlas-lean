@@ -5,3 +5,4 @@ Let $K$ be a nontrivially normed field, let $E$ and $F$ be normed spaces over $K
 ## Sources
 
 - [Mathlib, `ContDiffOn.smul`](https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/Analysis/Calculus/ContDiff/Operations.lean#L579 "ContDiffOn.smul").
+- [Mathlib, `ContDiffWithinAt.analyticWithinAt`](https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/Analysis/Calculus/ContDiff/Defs.lean#L150 "ContDiffWithinAt.analyticWithinAt") and [`contDiffWithinAt_omega_iff_analyticWithinAt`](https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/Analysis/Calculus/ContDiff/Defs.lean#L156 "contDiffWithinAt_omega_iff_analyticWithinAt"), for order $\omega$ and analyticity within a set, the equivalence for a complete target space.
