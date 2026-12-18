@@ -27,7 +27,7 @@ with the pressure $P(x, y)$ independent of $z$. Then:
 ## Proof depends on
 
 - [Chain rule for Jacobian matrices](../../../Analysis/real-functions/multivariable-calculus/jacobian-matrix/jacobian-matrix-comp.md): on each $C^1$ piece of $\gamma$, the derivative of $t \mapsto \phi_z(\gamma(t))$ is $\nabla\phi_z(\gamma(t))\cdot\gamma'(t)$, since $\phi_z$ is differentiable at every point of the open set $\Omega$.
-- [Integral of a derivative on an ordered interval](../../../Analysis/real-functions/integration/integral-of-a-derivative-on-an-ordered-interval.md): the integral over each piece is the change of $\phi_z$ between its ends, and these changes add up to zero around the closed curve.
+- [Integral of a derivative on an ordered interval](../../../Analysis/real-functions/integration/integral-of-a-derivative-on-an-ordered-interval.md): for item 2, with the antiderivative $z^3/3 - hz^2/2$ of $z(z - h)$, it gives $\frac{1}{h}\int_0^h z(z - h)\,dz = -h^2/6$; for item 3, the integral over each piece of $\gamma$ is the change of $\phi_z$ between its ends, and these changes add up to zero around the closed curve.
 
 ## Remarks
 
