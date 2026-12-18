@@ -5,7 +5,7 @@ If, in statistically steady homogeneous isotropic turbulence, the longitudinal f
 Let $J$, $u$, $\nu$ and $\epsilon_{ij}$ satisfy the hypotheses of the [von Kármán–Howarth equation](von-karman-howarth-equation.md), with kinetic energy per unit mass $E(t)$, longitudinal second- and third-order structure functions $S_{LL}(r; t)$ and $S_{LLL}(r; t)$, and $\epsilon_{LL}(\mathbf r) = \hat r_i\hat r_j\,\epsilon_{ij}(\mathbf r)$. Fix $t \in J$, $\ell > 0$ and $\epsilon \in \mathbb R$, and suppose that:
 
 1. (statistical steadiness) $\frac{dE}{dt}(t) = 0$ and $\frac{\partial S_{LL}}{\partial t}(r; t) = 0$ for $0 < r \le \ell$;
-2. (energy injected at larger scales) $\epsilon_{LL}(\mathbf r) = \frac23\,\epsilon$ for $0 < |\mathbf r| \le \ell$;
+2. (constant longitudinal forcing term) $\epsilon_{LL}(\mathbf r) = \frac23\,\epsilon$ for $0 < |\mathbf r| \le \ell$;
 3. (values at zero separation) $S_{LL}(r; t) \to 0$ and $S_{LLL}(r; t) \to 0$ as $r \to 0$.
 
 Then for every $0 < r \le \ell$,
