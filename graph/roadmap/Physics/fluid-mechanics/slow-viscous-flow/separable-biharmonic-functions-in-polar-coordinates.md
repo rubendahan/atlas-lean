@@ -30,8 +30,10 @@ Products of a function of $x$ and a function of $y$ are treated in [All real sep
 - [The planar Laplacian in polar coordinates](../../../Analysis/potential-theory/poisson-integral-formula-on-a-disc/fourier-separation/planar-laplacian-in-polar-coordinates.md): the Laplacian of $r^\lambda f(\theta)$, applied twice, to real and imaginary parts.
 - [The complex exponential is holomorphic and equal to its own derivative](../../../Analysis/special-functions/elementary-transcendental-functions/real-and-complex-exponential-functions/complex-exponential-derivative.md): derivatives of $r^\lambda$ and of the sines and cosines.
 - [Chain rule for Jacobian matrices](../../../Analysis/real-functions/multivariable-calculus/jacobian-matrix/jacobian-matrix-comp.md): the same derivatives.
+- [Derivative of a logarithm branch](../../../Analysis/special-functions/elementary-transcendental-functions/the-principal-logarithm-of-a-product/derivative-of-a-logarithm-branch.md): on the positive real axis, where the principal branch is the real logarithm, $\frac{d}{dr}\ln r = 1/r$, for the radial derivative of $r^\lambda = e^{\lambda\ln r}$.
 - [Variation of constants on a compact interval](../../../Analysis/ordinary-differential-equations/variation-of-constants-on-a-compact-interval.md): the solutions of the equation for $f$ on $I$ form a four-dimensional space.
-- [A linearly dependent family has vanishing Wronskian](../../../Analysis/calculus-in-normed-spaces/smooth-maps/iterated-derivatives-in-one-variable/wronskian-eq-zero-of-not-linear-independ.md): the four listed functions are independent when $\lambda \notin \{0, 1, 2\}$.
+- [A unit determinant tests whether a family is a basis](../../../LinearAlgebra/eigenvalues-and-canonical-forms/smith-normal-form/basis-test-by-a-unit-determinant.md): the four listed functions are independent when $\lambda \notin \{0, 1, 2\}$, because the complex matrix of their values and first three derivatives at a point of $I$ has nonzero determinant.
+- [A polynomial over an integral domain has at most as many roots as its degree](../../../Algebra/zeros-of-polynomials/card-roots-le-degree.md): that determinant reduces to a Vandermonde determinant in the four distinct exponents $\pm i\lambda$, $\pm i(\lambda - 2)$, which is nonzero.
 
 ## Remarks
 

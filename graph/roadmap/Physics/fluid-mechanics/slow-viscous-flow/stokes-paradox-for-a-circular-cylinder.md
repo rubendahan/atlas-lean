@@ -17,6 +17,9 @@ where $\Delta = \partial^2/\partial x^2 + \partial^2/\partial y^2$ acts on each 
 
 ## Proof depends on
 
+- [Real planar rotation matrices](../../../LinearAlgebra/special-matrices/rotation-matrices/real-planar-rotation-matrices.md): a rotation of the plane takes $U$ to $(|U|, 0)$.
+- [Laplacian comp linear Isometry Equiv](../../../Analysis/potential-theory/fundamental-solutions-of-the-laplacian/laplacian-comp-linear-isometry-equiv.md): the rotated velocity and pressure still solve the Stokes equations.
+- [Chain rule for Jacobian matrices](../../../Analysis/real-functions/multivariable-calculus/jacobian-matrix/jacobian-matrix-comp.md): the same change of coordinates, and the polar coordinates.
 - [Stokes' theorem for a smooth manifold with boundary](../../../Geometry/differential-geometry/differentiable-manifolds/differential-forms-and-integration/stokes-theorem-on-manifolds-with-boundary/stokes-for-a-smooth-manifold-with-boundary.md): on annuli, the flux of $u$ through the circles $|x| = \rho$ does not depend on $\rho$.
 - [Parameter derivative of a fixed-interval integral](../../../MeasureTheory/integration/differentiation-under-the-integral-sign/parameter-derivative-of-a-fixed-interval-integral.md): constructing a single-valued stream function in polar coordinates, and differentiating its $\sin\theta$ coefficient in $r$.
 - [Derivative of an interval integral at the upper endpoint](../../../Analysis/real-functions/integration/derivative-of-an-interval-integral-at-the-upper-endpoint.md): the same construction.
@@ -24,6 +27,7 @@ where $\Delta = \partial^2/\partial x^2 + \partial^2/\partial y^2$ acts on each 
 - [The pressure and vorticity of a Stokes flow are harmonic](pressure-and-vorticity-of-a-stokes-flow-are-harmonic.md): the stream function is biharmonic.
 - [The planar Laplacian in polar coordinates](../../../Analysis/potential-theory/poisson-integral-formula-on-a-disc/fourier-separation/planar-laplacian-in-polar-coordinates.md): the radial equation of the $\sin\theta$ coefficient on the exterior annuli.
 - [Coefficient identity for a $C^1$ periodic function](../../../Analysis/harmonic-analysis/fourier-series/absolutely-convergent-fourier-series/fourier-coeff-on-eq-of-has-deriv-at.md): integrating by parts in $\theta$ for that coefficient and the matching coefficients of the velocity.
+- [Norm of an integral](../../../MeasureTheory/integration/nonnegative-lebesgue-integral/lebesgue-integral/norm-integral-le-integral-norm.md): the errors in the Fourier coefficients of the velocity on each circle are at most the uniform velocity error there, which passes the limits at the wall and at infinity to the coefficients.
 - [Indicial powers for the biharmonic mode](../../../Analysis/potential-theory/biharmonic-fourier-modes-in-a-disk/indicial-powers-for-the-biharmonic-mode.md): the power solutions $r^{-1}$, $r$ and $r^3$ of the radial equation.
 - [Variation of constants on a compact interval](../../../Analysis/ordinary-differential-equations/variation-of-constants-on-a-compact-interval.md): after $r = e^t$, the radial equation has a four-dimensional solution space, which $r\ln r$, the further solution in Stokes's Eq. (130), completes.
 - [Real logarithm](../../../Analysis/special-functions/elementary-transcendental-functions/real-logarithm/log.md): the substitution $r = e^t$ and the solution $r\ln r$.
