@@ -9,22 +9,23 @@ $$u(x) = \frac{1}{8\pi\mu}\left(\frac{F}{r} + \frac{(F\cdot x)\,x}{r^3}\right), 
 that is, $u_i = G_{ij}F_j$, summing over $j$, with the Stokeslet tensor $G_{ij}(x) = \dfrac{1}{8\pi\mu}\left(\dfrac{\delta_{ij}}{r} + \dfrac{x_ix_j}{r^3}\right)$. Then:
 
 1. $u$ and $p$ are smooth on $\mathbb R^3\setminus\{0\}$ and solve the Stokes equations $\mu\,\Delta u = \nabla p$, $\nabla\cdot u = 0$ there.
-2. For every $R > 0$, with $n = x/R$ the outward unit normal and $dA$ the area measure on the sphere $|x| = R$, that is, its unsigned surface area, which in the spherical chart $X(\varphi, \theta) = R(\sin\varphi\cos\theta, \sin\varphi\sin\theta, \cos\varphi)$, $(\varphi, \theta) \in (0, \pi)\times(0, 2\pi)$, has density $R^2\sin\varphi\,d\varphi\,d\theta$, and summing over $i$,
+2. For every $R > 0$, write $X(\varphi, \theta) = R(\sin\varphi\cos\theta, \sin\varphi\sin\theta, \cos\varphi)$ for the point of the sphere $|x| = R$ with polar angle $\varphi$ and azimuth $\theta$, and $n = X/R$ for the outward unit normal there. Then, summing over $i$,
 
-    $$\int_{|x| = R}\left(\mu\,\frac{\partial u_k}{\partial x_i} - p\,\delta_{ik}\right)n_i\,dA = -F_k \qquad (k = 1, 2, 3).$$
+    $$\int_0^{2\pi}\!\!\int_0^{\pi}\Big(\mu\,\frac{\partial u_k}{\partial x_i} - p\,\delta_{ik}\Big)\big(X(\varphi, \theta)\big)\,n_i(\varphi, \theta)\,R^2\sin\varphi\,d\varphi\,d\theta = -F_k \qquad (k = 1, 2, 3),$$
+
+    the inner and outer integrals being integrals of continuous functions over intervals for Lebesgue measure. The left side is the flux of $\mu\,\partial u_k/\partial x_i - p\,\delta_{ik}$ through the sphere $|x| = R$, its surface integral written in spherical coordinates.
 
 ## Depends on
 
 - [Laplacian on a vector space as a sum of second directional derivatives](../../../Geometry/differential-geometry/differentiable-manifolds/riemannian-geometry/spectral-geometry/laplace-beltrami-operator/laplacian-vector-space.md)
 - [Divergence of a vector field](../../../Probability/stochastic-calculus/fokker-planck-equation/divergence.md)
 - [Gradient of a function on Euclidean coordinate space](../../../Probability/stochastic-calculus/fokker-planck-equation/grad.md)
-- [Unsigned area on one patch and across charts](../../../Geometry/differential-geometry/curves-and-surfaces/surfaces-and-hypersurfaces/smooth-embedded-surface-patches/unsigned-area.md): the area measure $dA$ of item 2, with density $\|X_\varphi\times X_\theta\| = R^2\sin\varphi$ in the spherical chart.
+- [Lebesgue measure on the real line](../../../MeasureTheory/lebesgue-measure/lebesgue-measure-on-euclidean-spaces/lebesgue-measure-on-the-real-line/lebesgue-measure.md)
+- [Bochner integral](../../../MeasureTheory/integration/nonnegative-lebesgue-integral/lebesgue-integral/integral.md): the integrals over intervals in item 2.
 
 ## Proof depends on
 
-- [Product integral as an iterated integral](../../../MeasureTheory/integration/iterated-integrals/product-integral-as-an-iterated-integral.md): on $|x| = R$ the integrand of item 2 equals $-\big(F_k + 3n_k(F\cdot n)\big)/(8\pi R^2)$, so item 2 needs the area $\int dA = 4\pi R^2$ and the second moments $\int n_jn_k\,dA = \tfrac{4\pi R^2}{3}\delta_{jk}$, which give $-(4\pi R^2F_k + 4\pi R^2F_k)/(8\pi R^2) = -F_k$. The chart $X$ misses only the closed half great circle $C = \{(R\sin t, 0, R\cos t) : 0 \le t \le \pi\}$, and $C$ has area zero: it is $Z(\{\pi/2\}\times[0, \pi])$ for the injective chart $Z(\varphi, \theta) = R(\sin\varphi\sin\theta, \cos\varphi, \sin\varphi\cos\theta)$ on $(0, \pi)\times(-\pi/2, 3\pi/2)$, a parameter set of measure zero (next two entries), so that, the area of a set inside a chart being the integral of the chart density over its preimage, $C$ has area zero. Computing over $(0, \pi)\times(0, 2\pi)$ as iterated integrals: $\int dA = \int_0^{2\pi}\!\int_0^\pi R^2\sin\varphi\,d\varphi\,d\theta = 4\pi R^2$; $\int n_3^2\,dA = 2\pi R^2\int_0^\pi\cos^2\varphi\sin\varphi\,d\varphi = \tfrac{4\pi R^2}{3}$; $\int n_1^2\,dA = \int n_2^2\,dA = \pi R^2\int_0^\pi\sin^3\varphi\,d\varphi = \tfrac{4\pi R^2}{3}$; and the moments $\int n_jn_k\,dA$ with $j \neq k$ vanish because $\int_0^{2\pi}\cos\theta\,d\theta$, $\int_0^{2\pi}\sin\theta\,d\theta$ and $\int_0^{2\pi}\cos\theta\sin\theta\,d\theta$ are $0$.
-- [Lebesgue measure of a closed interval](../../../MeasureTheory/lebesgue-measure/lebesgue-measure-on-euclidean-spaces/lebesgue-measure-on-the-real-line/closed-interval.md): the singleton $[\pi/2, \pi/2]$ has length zero.
-- [Outer measure of a Cartesian rectangle](../../../MeasureTheory/integration/iterated-integrals/rectangle-product-measure.md): hence $\{\pi/2\}\times[0, \pi]$ has product (Lebesgue) measure $0\cdot\pi = 0$ in the parameter plane of $Z$.
+- [Integral of a derivative on an ordered interval](../../../Analysis/real-functions/integration/integral-of-a-derivative-on-an-ordered-interval.md): at $X(\varphi, \theta)$ the integrand of item 2, before the factor $R^2\sin\varphi$, equals $-\big(F_k + 3n_k(F\cdot n)\big)/(8\pi R^2)$, so the left side is $-\frac{1}{8\pi}\big(F_kI + 3\sum_jF_jI_{jk}\big)$ with $I = \int_0^{2\pi}\!\int_0^\pi\sin\varphi\,d\varphi\,d\theta$ and $I_{jk} = \int_0^{2\pi}\!\int_0^\pi n_jn_k\sin\varphi\,d\varphi\,d\theta$. From the antiderivatives of $\sin\varphi$, $\cos^2\varphi\sin\varphi$, $\sin^3\varphi$, $\cos^2\theta$, $\sin^2\theta$, $\cos\theta$, $\sin\theta$ and $\cos\theta\sin\theta$: $I = 4\pi$, $I_{33} = 2\pi\cdot\tfrac23$, $I_{11} = I_{22} = \pi\cdot\tfrac43$, so each diagonal $I_{jj} = \tfrac{4\pi}{3}$, and $I_{jk} = 0$ for $j \neq k$ because $\int_0^{2\pi}\cos\theta\,d\theta$, $\int_0^{2\pi}\sin\theta\,d\theta$ and $\int_0^{2\pi}\cos\theta\sin\theta\,d\theta$ vanish. Hence the left side is $-\frac{1}{8\pi}(4\pi F_k + 4\pi F_k) = -F_k$.
 
 ## Remarks
 
