@@ -29,7 +29,9 @@ $$\int_{\Omega} (\nabla \cdot X)(x)\, dx = \int_{\partial \Omega} X(x) \cdot \nu
 
 ## Remarks
 
-The source's claims beyond the statement above. The source states the theorem for bounded open subsets of $\mathbb R^n$ in every dimension $n$ (Theorem 1.46, p. 17), and notes that it also applies to a cube and to other regions whose boundary is piecewise smooth (p. 18). The page [Unification of Green's, Stokes', divergence, and Cauchy integral theorems](../../../LinearAlgebra/bilinear-and-quadratic-forms/clifford-algebras-and-spin-geometry/geometric-algebra-and-calculus/unification-of-green-stokes-divergence-and-cauchy-theorems.md) states a form of this identity, including piecewise $C^1$ boundaries, in the language of geometric calculus.
+The source's claims beyond the statement above. The source states the theorem for bounded open subsets of $\mathbb R^n$ in every dimension $n$ (Theorem 1.46, p. 17), and notes that it also applies to a cube and to other regions whose boundary is piecewise smooth (p. 18).
+
+The page [Unification of Green's, Stokes', divergence, and Cauchy integral theorems](../../../LinearAlgebra/bilinear-and-quadratic-forms/clifford-algebras-and-spin-geometry/geometric-algebra-and-calculus/unification-of-green-stokes-divergence-and-cauchy-theorems.md) states a form of this identity, including piecewise $C^1$ boundaries, in the language of geometric calculus.
 
 ## Sources
 

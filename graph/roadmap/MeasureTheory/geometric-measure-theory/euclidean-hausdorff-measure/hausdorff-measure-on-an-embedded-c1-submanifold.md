@@ -22,6 +22,7 @@ the integral being the lower Lebesgue integral of a nonnegative function with re
 
 - [Mean-value estimate from Gâteaux derivatives along a segment](../../../Analysis/calculus-in-normed-spaces/frechet-derivatives/directional-derivatives-on-banach-spaces/mean-value-estimate-from-gateaux-derivatives.md): $\psi$ is Lipschitz on every closed ball contained in $V$, where its continuous derivative is bounded.
 - The [Heine–Borel theorem](../../../Topology/metric-spaces/heine-borel.md) and the [extreme value theorem](../../../Topology/compactness/extreme-value-theorem/exists-is-max-on.md): a closed ball contained in $V$ is compact, so the norm of the continuous derivative of $\psi$ attains a maximum on it, which bounds the derivative there.
+- [Continuous maps are Borel measurable](../../measurable-spaces/borel-algebras-and-continuous-maps/continuous-maps-are-borel-measurable/borel-measurable.md): $\psi^{-1}(A)$ is a Borel subset of $V$ for a Borel set $A$, so the area formula applies to it.
 - [Area formula for locally Lipschitz maps](area-formula-for-locally-lipschitz-maps.md): applied to $\psi$ on $\psi^{-1}(A)$, where $\psi$ is injective; its Jacobian $\sqrt{\det(D\psi^{\mathsf T} D\psi)}$ is the density above.
 
 ## Sources
