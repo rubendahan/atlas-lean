@@ -1,6 +1,6 @@
 # The Stokeslet: Stokes flow due to a point force
 
-A force concentrated at one point of a viscous fluid that fills space drives an explicit Stokes flow, the Stokeslet: it solves the Stokes equations away from the point, the iterated integral of item 2, taken in spherical coordinates about the point, equals minus the force, its velocity falls off like the inverse distance from the point and its pressure is a dipole.
+A force concentrated at one point of a viscous fluid that fills space drives an explicit Stokes flow, the Stokeslet: it solves the Stokes equations away from the point, the iterated integral of item 2, taken in spherical coordinates about the point, equals minus the force, its velocity falls off like the inverse distance from the point and its pressure is $F\cdot x/(4\pi|x|^3)$.
 
 Let $\mu > 0$ and $F \in \mathbb R^3$. For $x \in \mathbb R^3 \setminus \{0\}$ write $r = |x|$ and put
 
@@ -32,6 +32,7 @@ that is, $u_i = G_{ij}F_j$, summing over $j$, with the Stokeslet tensor $G_{ij}(
 - [Product rule for partial derivatives](../../../Probability/stochastic-calculus/fokker-planck-equation/pderiv-mul.md): item 1, differentiating $u$ and $p$.
 - [The function 1/|x| is harmonic on ℝ³ away from the origin](../../../Analysis/potential-theory/fundamental-solutions-of-the-laplacian/laplacian-inv-norm-eq-zero.md): item 1, the Laplacian of the term $F/r$.
 - [Chain rule for Jacobian matrices](../../../Analysis/real-functions/multivariable-calculus/jacobian-matrix/jacobian-matrix-comp.md): item 1, derivatives of functions of $r$.
+- [Fréchet derivative of the norm at a nonzero point](../../../Analysis/hilbert-spaces/derivatives-of-the-norm/has-fderiv-at-norm.md): the derivative $h \mapsto x\cdot h/|x|$ of $r = |x|$ away from $0$, in items 1 and 2.
 - [The complex exponential is holomorphic and equal to its own derivative](../../../Analysis/special-functions/elementary-transcendental-functions/real-and-complex-exponential-functions/complex-exponential-derivative.md): item 2, derivatives of sines and cosines.
 - [Addition law for the complex exponential](../../../Analysis/special-functions/elementary-transcendental-functions/real-and-complex-exponential-functions/addition-law-for-the-complex-exponential.md): item 2, products of sines and cosines.
 - [Integral of a derivative on an ordered interval](../../../Analysis/real-functions/integration/integral-of-a-derivative-on-an-ordered-interval.md): item 2, the one-variable integrals in $\varphi$ and $\theta$.

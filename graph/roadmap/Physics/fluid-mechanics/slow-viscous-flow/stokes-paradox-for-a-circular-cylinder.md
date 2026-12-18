@@ -31,7 +31,7 @@ where $\Delta = \partial^2/\partial x^2 + \partial^2/\partial y^2$ acts on each 
 - [Indicial powers for the biharmonic mode](../../../Analysis/potential-theory/biharmonic-fourier-modes-in-a-disk/indicial-powers-for-the-biharmonic-mode.md): the power solutions $r^{-1}$, $r$ and $r^3$ of the radial equation.
 - [Variation of constants on a compact interval](../../../Analysis/ordinary-differential-equations/variation-of-constants-on-a-compact-interval.md): after $r = e^t$, the radial equation has a four-dimensional solution space, which $r\ln r$, the further solution in Stokes's Eq. (130), completes.
 - [Real logarithm](../../../Analysis/special-functions/elementary-transcendental-functions/real-logarithm/log.md): the substitution $r = e^t$ and the solution $r\ln r$.
-- [Derivative of a logarithm branch](../../../Analysis/special-functions/elementary-transcendental-functions/the-principal-logarithm-of-a-product/derivative-of-a-logarithm-branch.md): on the positive real axis, where the principal branch is the real logarithm, $\frac{d}{dr}\ln r = 1/r$, for the substitution $r = e^t$ and the solution $r\ln r$.
+- [The principal logarithm is holomorphic on the slit plane with derivative 1/z](../../../Analysis/special-functions/elementary-transcendental-functions/principal-logarithm-holomorphic.md): on the positive real axis the principal logarithm is the real logarithm, with derivative $1/r$, for the substitution $r = e^t$ and the solution $r\ln r$.
 
 ## Remarks
 

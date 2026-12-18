@@ -32,9 +32,10 @@ For $B, D$ as in item 1, the real part $\operatorname{Re}\Psi_{B,D}$ is a real-v
 ## Proof depends on
 
 - [Separable biharmonic functions in polar coordinates](separable-biharmonic-functions-in-polar-coordinates.md): each $\Psi_{B,D}$ is biharmonic.
+- [Inverse function theorem](../../../Analysis/calculus-in-normed-spaces/inverse-function-theorem.md): the polar coordinates are smooth on the wider sector $|\theta| < \pi$, where the wall velocity is taken.
 - [The complex exponential is holomorphic and equal to its own derivative](../../../Analysis/special-functions/elementary-transcendental-functions/real-and-complex-exponential-functions/complex-exponential-derivative.md): the derivatives of $\Psi_{B,D}$ in $r$ and $\theta$.
 - [Chain rule for Jacobian matrices](../../../Analysis/real-functions/multivariable-calculus/jacobian-matrix/jacobian-matrix-comp.md): the derivatives of $\Psi_{B,D}$, composed of exponentials, the logarithm and cosines.
-- [Derivative of a logarithm branch](../../../Analysis/special-functions/elementary-transcendental-functions/the-principal-logarithm-of-a-product/derivative-of-a-logarithm-branch.md): on the positive real axis, where the principal branch is the real logarithm, $\frac{d}{dr}\ln r = 1/r$, for the radial derivative of $r^\lambda = e^{\lambda\ln r}$.
+- [The principal logarithm is holomorphic on the slit plane with derivative 1/z](../../../Analysis/special-functions/elementary-transcendental-functions/principal-logarithm-holomorphic.md): on the positive real axis the principal logarithm is the real logarithm, with derivative $1/r$, for the radial derivative of $r^\lambda = e^{\lambda\ln r}$.
 - [Addition law for the complex exponential](../../../Analysis/special-functions/elementary-transcendental-functions/real-and-complex-exponential-functions/addition-law-for-the-complex-exponential.md): the product-to-sum formulas for the determinant of the wall conditions.
 - [A unit determinant tests whether a family is a basis](../../../LinearAlgebra/eigenvalues-and-canonical-forms/smith-normal-form/basis-test-by-a-unit-determinant.md): the two wall conditions, a homogeneous linear system in $(B, D)$ over $\mathbb C$, have a solution other than $(0, 0)$ exactly when its determinant vanishes.
 

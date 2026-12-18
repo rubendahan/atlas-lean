@@ -1,6 +1,6 @@
 # The pressure and vorticity of a Stokes flow are harmonic
 
-In a steady Stokes flow the pressure and every component of the vorticity are harmonic, and every velocity component is biharmonic; in a planar Stokes flow the stream function is biharmonic.
+In a steady Stokes flow with no body force the pressure and every component of the vorticity are harmonic, and every velocity component is biharmonic; in a planar Stokes flow with no body force the stream function is biharmonic.
 
 Let $V \subseteq \mathbb R^3$ be open and $\mu > 0$, and let $u \in C^4(V;\mathbb R^3)$ and $p \in C^3(V)$ solve the steady Stokes equations
 
