@@ -15,10 +15,12 @@ the integral being the lower Lebesgue integral of a nonnegative function with re
 - [Continuous differentiability on a set](../../../Analysis/calculus-in-normed-spaces/smooth-maps/continuous-differentiability-on-a-set.md)
 - [Determinant of a linear map](../../../LinearAlgebra/determinants-and-matrix-identities/determinants-of-linear-maps/determinant-of-a-linear-map/det.md)
 - [Lower Lebesgue integral](../../integration/nonnegative-lebesgue-integral/lebesgue-integral/lintegral.md)
+- [Borel σ-algebra](../../measurable-spaces/measurable-spaces-and-measurable-functions/sigma-algebras/borel.md)
 
 ## Proof depends on
 
-- [Area formula for locally Lipschitz maps](area-formula-for-locally-lipschitz-maps.md): the proof applies it to $\psi$, which is Lipschitz on every closed ball contained in $V$ because its derivative is continuous, hence bounded, on such a ball, on the set $\psi^{-1}(A)$, where $\psi$ is injective; its Jacobian $\sqrt{\det(D\psi^{\mathsf T} D\psi)}$ is the density above.
+- [Mean-value estimate from Gâteaux derivatives along a segment](../../../Analysis/calculus-in-normed-spaces/frechet-derivatives/directional-derivatives-on-banach-spaces/mean-value-estimate-from-gateaux-derivatives.md): $\psi$ is Lipschitz on every closed ball contained in $V$, where its continuous derivative is bounded.
+- [Area formula for locally Lipschitz maps](area-formula-for-locally-lipschitz-maps.md): applied to $\psi$ on $\psi^{-1}(A)$, where $\psi$ is injective; its Jacobian $\sqrt{\det(D\psi^{\mathsf T} D\psi)}$ is the density above.
 
 ## Sources
 

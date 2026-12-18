@@ -21,8 +21,8 @@ where $dA$ is the surface measure of $\partial \Omega(t)$: two-dimensional Hausd
 ## Proof depends on
 
 - [Reynolds transport theorem for a region carried by a flow](reynolds-transport-theorem-volume-form.md): the proof starts from its formula, for the same particle paths and regions $\Omega(t)$.
-- [The differential of a nonlinear ODE with respect to its initial data](../../../Analysis/ordinary-differential-equations/dependence-on-initial-data/first-variation-of-a-nonautonomous-banach-ode.md): $X(t, \cdot)$ is continuous on $U_0$, so the image $X(t, \overline{\Omega_0})$ of the compact set $\overline{\Omega_0} \subseteq U_0$ is compact and lies in $U$. It contains $\Omega(t)$, and it lies in $\overline{\Omega(t)}$ because $\Omega_0$ is dense in $\overline{\Omega_0}$; being closed, it equals $\overline{\Omega(t)}$. So $\Omega(t)$ is bounded, its closure lies in the open set $U$, and $f(\cdot, t)\, v(\cdot, t)$ is continuously differentiable on $U$, as the divergence theorem requires.
-- [Divergence theorem on a bounded domain in ℝ³ with C¹ boundary](../../../Analysis/real-functions/multivariable-calculus/divergence-theorem-on-a-bounded-domain-with-c1-boundary.md): the proof applies it, for each $t$, to $G = U$, $\Omega(t)$ and $X = f(\cdot, t)\, v(\cdot, t)$, turning $\int_{\Omega(t)} \nabla \cdot (f v)\, dx$ in the volume form into the boundary integral.
+- [The differential of a nonlinear ODE with respect to its initial data](../../../Analysis/ordinary-differential-equations/dependence-on-initial-data/first-variation-of-a-nonautonomous-banach-ode.md): $X(t, \cdot)$ is continuous, so $\overline{\Omega(t)} = X(t, \overline{\Omega_0})$ is a compact subset of $U$.
+- [Divergence theorem on a bounded domain in ℝ³ with C¹ boundary](../../../Analysis/real-functions/multivariable-calculus/divergence-theorem-on-a-bounded-domain-with-c1-boundary.md): applied, for each $t$, to $G = U$, $\Omega(t)$ and $X = f(\cdot, t)\, v(\cdot, t)$, it turns $\int_{\Omega(t)} \nabla \cdot (f v)\, dx$ into the boundary integral.
 
 ## Sources
 
