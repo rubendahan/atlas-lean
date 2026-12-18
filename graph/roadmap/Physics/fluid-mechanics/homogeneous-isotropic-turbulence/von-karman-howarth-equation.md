@@ -6,7 +6,7 @@ Let $\nu > 0$, let $\epsilon_{ij} : \mathbb R^3 \to \mathbb R$ ($i, j = 1, 2, 3$
 
 1. (regularity) $C_{ij}(\mathbf r; \cdot)$ is continuously differentiable on $J$ for every $\mathbf r \in \mathbb R^3$; for every $t \in J$, $C_{ij}(\cdot\,; t)$ is twice continuously differentiable on $\mathbb R^3 \setminus \{0\}$, and $C_{ij,k}(\cdot\,; t)$ is continuously differentiable on $\mathbb R^3 \setminus \{0\}$ and bounded on $\{\mathbf r : 0 < |\mathbf r| < \delta\}$ for some $\delta > 0$;
 2. (incompressibility) for every $t \in J$ and all $i, j$, the vector fields $\mathbf r \mapsto (C_{1j}, C_{2j}, C_{3j})(\mathbf r; t)$ and $\mathbf r \mapsto (C_{ij,1}, C_{ij,2}, C_{ij,3})(\mathbf r; t)$ have zero [divergence](../../../Analysis/partial-differential-equations/singularity-formation-for-the-euler-equations/div.md) on $\mathbb R^3 \setminus \{0\}$, which is the form $\nabla\cdot u = 0$ takes for the correlations when the derivatives may be taken inside the average;
-3. (the correlation equation) for every $t \in J$ and every $\mathbf r \neq 0$, with derivatives in $\mathbf r$, summation over $k$, and $\nabla^2 C_{ij} = \sum_k \partial^2 C_{ij}/\partial r_k^2$ the [Laplacian](../../../Geometry/differential-geometry/differentiable-manifolds/riemannian-geometry/spectral-geometry/laplace-beltrami-operator/laplacian.md) of each component $C_{ij}(\cdot\,; t)$ on $\mathbb R^3$,
+3. (the correlation equation) for every $t \in J$ and every $\mathbf r \neq 0$, with derivatives in $\mathbf r$, summation over $k$, and $\nabla^2 C_{ij} = \sum_k \partial^2 C_{ij}/\partial r_k^2$ the [Laplacian](../../../Geometry/differential-geometry/differentiable-manifolds/riemannian-geometry/spectral-geometry/laplace-beltrami-operator/laplacian.md) of each component $C_{ij}(\cdot\,; t)$ on $\mathbb R^3$, which equals this sum of second derivatives where $C_{ij}(\cdot\,; t)$ is twice differentiable ([flat Laplacian](../../../Geometry/differential-geometry/differentiable-manifolds/riemannian-geometry/spectral-geometry/laplace-beltrami-operator/laplacian-vector-space-eq-laplacian.md)),
 
     $$\frac{\partial C_{ij}}{\partial t}(\mathbf r; t) = -\frac{\partial C_{ik,j}}{\partial r_k}(\mathbf r; t) - \frac{\partial C_{jk,i}}{\partial r_k}(\mathbf r; t) + \epsilon_{ij}(\mathbf r) + 2\nu\,\nabla^2 C_{ij}(\mathbf r; t).$$
 
@@ -24,6 +24,7 @@ where $S_{LL}$, $S_{LLL}$ and their derivatives are evaluated at $(r; t)$ and $E
 - [Divergence](../../../Analysis/partial-differential-equations/singularity-formation-for-the-euler-equations/div.md)
 - [Continuous differentiability on a set](../../../Analysis/calculus-in-normed-spaces/smooth-maps/continuous-differentiability-on-a-set.md)
 - [Laplace–Beltrami operator](../../../Geometry/differential-geometry/differentiable-manifolds/riemannian-geometry/spectral-geometry/laplace-beltrami-operator/laplacian.md)
+- [The Laplacian on a vector space is the flat Laplacian at twice-differentiable points](../../../Geometry/differential-geometry/differentiable-manifolds/riemannian-geometry/spectral-geometry/laplace-beltrami-operator/laplacian-vector-space-eq-laplacian.md)
 
 ## Proof depends on
 
