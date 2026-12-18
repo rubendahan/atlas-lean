@@ -26,7 +26,7 @@ Then:
 
 ## Proof depends on
 
-None.
+- [Mean value theorem for real functions](../../../Analysis/real-functions/differential-calculus/mean-value-theorem.md)
 
 ## Remarks
 
