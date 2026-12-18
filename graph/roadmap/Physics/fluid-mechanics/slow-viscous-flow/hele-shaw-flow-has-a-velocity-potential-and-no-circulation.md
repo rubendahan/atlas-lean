@@ -23,6 +23,7 @@ with the pressure $P(x, y)$ independent of $z$. Then:
 
 - [Partial derivative along a coordinate axis](../../../Analysis/real-functions/multivariable-calculus/partial-derivatives-and-symmetry-of-mixed-partia/partial-deriv.md)
 - [Gradient of a function on Euclidean coordinate space](../../../Probability/stochastic-calculus/fokker-planck-equation/grad.md)
+- [Continuous differentiability on a set](../../../Analysis/calculus-in-normed-spaces/smooth-maps/continuous-differentiability-on-a-set.md): the class $C^2(\Omega)$ of the pressure on the open set $\Omega$, and the $C^1$ pieces of the curves in item 3.
 
 ## Proof depends on
 
