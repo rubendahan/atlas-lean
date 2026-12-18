@@ -22,7 +22,7 @@ that is, $u_i = G_{ij}F_j$, summing over $j$, with the Stokeslet tensor $G_{ij}(
 
 ## Proof depends on
 
-- [Stokes' theorem for a smooth manifold with boundary](../../../Geometry/differential-geometry/differentiable-manifolds/differential-forms-and-integration/stokes-theorem-on-manifolds-with-boundary/stokes-for-a-smooth-manifold-with-boundary.md)
+- [Fourier integral of area measure on a two-sphere](../../../Analysis/harmonic-analysis/oscillatory-integrals-and-restriction/fourier-transform-of-area-measure-on-a-two-sphere.md): on $|x| = R$ the integrand of item 2 equals $-\big(F_k + 3n_k(F\cdot n)\big)/(8\pi R^2)$, so item 2 needs the area $\int dA = 4\pi R^2$ and the second moments $\int n_jn_k\,dA = \tfrac{4\pi R^2}{3}\delta_{jk}$, which give $-(4\pi R^2F_k + 4\pi R^2F_k)/(8\pi R^2) = -F_k$. Both follow from this page: the left side $\int e^{ix\cdot\xi}\,dA$ is smooth in $\xi$, the right side $4\pi R\sin(R|\xi|)/|\xi|$ equals $4\pi R^2 - \tfrac{2\pi R^4}{3}|\xi|^2 + O(|\xi|^4)$, and comparing the values and the second derivatives at $\xi = 0$ gives $\int dA = 4\pi R^2$ and $\int x_jx_k\,dA = \tfrac{4\pi R^4}{3}\delta_{jk}$.
 
 ## Remarks
 
