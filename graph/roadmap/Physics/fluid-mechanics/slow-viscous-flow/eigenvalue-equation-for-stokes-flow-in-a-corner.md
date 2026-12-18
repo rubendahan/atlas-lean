@@ -23,6 +23,8 @@ For $B, D$ as in item 1, the real part $\operatorname{Re}\Psi_{B,D}$ is a real-v
 
 - [Laplacian on a vector space as a sum of second directional derivatives](../../../Geometry/differential-geometry/differentiable-manifolds/riemannian-geometry/spectral-geometry/laplace-beltrami-operator/laplacian-vector-space.md)
 - [Euclidean curl](../rotational-fluid-motion/euclidean-curl.md)
+- [Complex sine](../../../Analysis/special-functions/elementary-transcendental-functions/real-and-complex-exponential-functions/complex-sine.md)
+- [Complex cosine](../../../Analysis/special-functions/elementary-transcendental-functions/real-and-complex-exponential-functions/complex-cosine.md)
 
 ## Proof depends on
 

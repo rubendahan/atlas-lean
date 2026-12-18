@@ -31,6 +31,7 @@ that is, $u_i = G_{ij}F_j$, summing over $j$, with the Stokeslet tensor $G_{ij}(
 ## Proof depends on
 
 - [Regular tempered distributions of polynomially weighted integrable functions](../../../Analysis/distributions/tempered-distributions/definitions-and-examples/regular-tempered-distribution.md): applied to each component $f$ of $u$ and of $p$ with $d = 4$ and $g = |f|\,(1 + |x|^2)^{-2}$, which is integrable because $|u| \le C/r$ and $|p| \le C/r^2$; restricted to compactly supported test functions, these are the distributions of item 3.
+- [Change of variables to spherical coordinates](../../../Analysis/real-functions/multivariable-calculus/integral-comp-spherical-symm.md): with the volume factor $r^2$, the bounds above make $g$ integrable, the radial integrands being $O(r)$ and $O(1)$ near $0$ and $O(r^{-3})$ and $O(r^{-4})$ at infinity for $u$ and $p$.
 - [Stokes' theorem for a smooth manifold with boundary](../../../Geometry/differential-geometry/differentiable-manifolds/differential-forms-and-integration/stokes-theorem-on-manifolds-with-boundary/stokes-for-a-smooth-manifold-with-boundary.md)
 
 ## Remarks
