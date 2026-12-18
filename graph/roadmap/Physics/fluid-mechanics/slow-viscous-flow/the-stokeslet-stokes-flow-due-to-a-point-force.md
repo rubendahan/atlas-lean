@@ -23,12 +23,14 @@ that is, $u_i = G_{ij}F_j$, summing over $j$, with the Stokeslet tensor $G_{ij}(
 
 - [Laplacian on a vector space as a sum of second directional derivatives](../../../Geometry/differential-geometry/differentiable-manifolds/riemannian-geometry/spectral-geometry/laplace-beltrami-operator/laplacian-vector-space.md)
 - [Divergence of a vector field](../../../Probability/stochastic-calculus/fokker-planck-equation/divergence.md)
+- [Gradient of a function on Euclidean coordinate space](../../../Probability/stochastic-calculus/fokker-planck-equation/grad.md)
 - [Surface measure on the boundary](../../../Biology/biophysics/weak-cahn-hilliard-darcy-tumour-models/surface-measure.md): here on the sphere $|x| = R$, where it is the area measure $dA$ of item 2.
 - [Action of a differential operator on distributions](../../../Analysis/distributions/distributional-derivatives/action-of-a-differential-operator-on-distributions.md)
 - [Delta distribution](../../../Analysis/distributions/tempered-distributions/definitions-and-examples/delta-distribution.md): restricted to compactly supported test functions.
 
 ## Proof depends on
 
+- [Regular tempered distributions of polynomially weighted integrable functions](../../../Analysis/distributions/tempered-distributions/definitions-and-examples/regular-tempered-distribution.md): applied to each component $f$ of $u$ and of $p$ with $d = 4$ and $g = |f|\,(1 + |x|^2)^{-2}$, which is integrable because $|u| \le C/r$ and $|p| \le C/r^2$; restricted to compactly supported test functions, these are the distributions of item 3.
 - [Stokes' theorem for a smooth manifold with boundary](../../../Geometry/differential-geometry/differentiable-manifolds/differential-forms-and-integration/stokes-theorem-on-manifolds-with-boundary/stokes-for-a-smooth-manifold-with-boundary.md)
 
 ## Remarks

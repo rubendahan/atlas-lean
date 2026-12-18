@@ -22,6 +22,7 @@ with the pressure $P(x, y)$ independent of $z$. Then:
 ## Depends on
 
 - [Partial derivative along a coordinate axis](../../../Analysis/real-functions/multivariable-calculus/partial-derivatives-and-symmetry-of-mixed-partia/partial-deriv.md)
+- [Gradient of a function on Euclidean coordinate space](../../../Probability/stochastic-calculus/fokker-planck-equation/grad.md)
 
 ## Proof depends on
 

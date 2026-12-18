@@ -20,6 +20,7 @@ For planar flows the same holds for the stream function:
 
 - [Laplacian on a vector space as a sum of second directional derivatives](../../../Geometry/differential-geometry/differentiable-manifolds/riemannian-geometry/spectral-geometry/laplace-beltrami-operator/laplacian-vector-space.md)
 - [Divergence of a vector field](../../../Probability/stochastic-calculus/fokker-planck-equation/divergence.md)
+- [Gradient of a function on Euclidean coordinate space](../../../Probability/stochastic-calculus/fokker-planck-equation/grad.md)
 - [Euclidean curl](../rotational-fluid-motion/euclidean-curl.md)
 
 ## Proof depends on
