@@ -24,7 +24,7 @@ where $dA$ is the surface measure of $\partial \Omega(t)$: two-dimensional Hausd
 - [Reynolds transport theorem for a region carried by a flow](reynolds-transport-theorem-volume-form.md): the proof starts from its formula, for the same particle paths and regions $\Omega(t)$.
 - [The differential of a nonlinear ODE with respect to its initial data](../../../Analysis/ordinary-differential-equations/dependence-on-initial-data/first-variation-of-a-nonautonomous-banach-ode.md): $X(t, \cdot)$ is continuous, so $\overline{\Omega(t)} = X(t, \overline{\Omega_0})$ is a compact subset of $U$.
 - [Divergence theorem on a bounded domain in ℝ³ with C¹ boundary](../../../Analysis/real-functions/multivariable-calculus/divergence-theorem-on-a-bounded-domain-with-c1-boundary.md): applied, for each $t$, to $G = U$, $\Omega(t)$ and $X = f(\cdot, t)\, v(\cdot, t)$, it turns $\int_{\Omega(t)} \nabla \cdot (f v)\, dx$ into the boundary integral.
-- [Scalar multiplication of continuously differentiable maps on sets](../../../Analysis/calculus-in-normed-spaces/smooth-maps/scalar-multiplication-on-sets.md): $f(\cdot, t)\, v(\cdot, t)$ is continuously differentiable on $U$, as the divergence theorem requires.
+- [Composition of continuously differentiable maps on sets](../../../Analysis/calculus-in-normed-spaces/smooth-maps/composition-on-sets.md) and [scalar multiplication of continuously differentiable maps on sets](../../../Analysis/calculus-in-normed-spaces/smooth-maps/scalar-multiplication-on-sets.md): $f(\cdot, t)$ and $v(\cdot, t)$ are continuously differentiable on $U$, as compositions with $x \mapsto (x, t)$, and so is $f(\cdot, t)\, v(\cdot, t)$, as the divergence theorem requires.
 
 ## Sources
 
