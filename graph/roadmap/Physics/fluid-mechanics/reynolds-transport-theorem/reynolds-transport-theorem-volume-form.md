@@ -18,7 +18,6 @@ Here $\nabla \cdot (f v)$ and $\nabla \cdot v$ are divergences in the space vari
 
 ## Depends on
 
-- [Euler's identity for the Jacobian of a flow](euler-s-identity-for-the-flow-jacobian.md): the same particle paths, whose Jacobian the proof differentiates.
 - [Fréchet derivative at a point](../../../Analysis/calculus-in-normed-spaces/frechet-derivatives/derivative-at-a-point.md)
 - [Continuous differentiability on a set](../../../Analysis/calculus-in-normed-spaces/smooth-maps/continuous-differentiability-on-a-set.md)
 - [Bochner integral](../../../MeasureTheory/integration/nonnegative-lebesgue-integral/lebesgue-integral/integral.md)
@@ -28,6 +27,7 @@ Here $\nabla \cdot (f v)$ and $\nabla \cdot v$ are divergences in the space vari
 
 ## Proof depends on
 
+- [Euler's identity for the Jacobian of a flow](euler-s-identity-for-the-flow-jacobian.md): the time derivative of the Jacobian $J(t, a)$ of the same particle paths, used in the last step below.
 - [The differential of a nonlinear ODE with respect to its initial data](../../../Analysis/ordinary-differential-equations/dependence-on-initial-data/first-variation-of-a-nonautonomous-banach-ode.md): $X$ is continuously differentiable on $I \times U_0$, and $D_a X(\cdot, a)$ solves the variational equation along the path through $a$.
 - [Picard–Lindelöf theorem with an explicit existence interval](../../../Analysis/ordinary-differential-equations/picard-iteration/picard-lindelof-theorem.md): uniqueness of solutions. If $X(t, a) = X(t, b)$, the two particle paths solve the same equation with the same value at time $t$, so they agree on all of $I$ (the set of times where they agree is closed, and open by local uniqueness), and $a = X(t_0, a) = X(t_0, b) = b$. Hence $a \mapsto X(t, a)$ is injective.
 - [Liouville's formula for the principal matrix solution](../../../Analysis/ordinary-differential-equations/linear-systems-and-fundamental-matrices/fundamental-matrix-liouville-det.md), with [global existence and uniqueness for homogeneous linear ODEs](../../../Analysis/ordinary-differential-equations/linear-systems-and-fundamental-matrices/exists-unique-has-deriv-at-eq-continuous.md): fix $a$ and $t$, let $K$ be the closed interval between $t_0$ and $t$, and extend $A(s) = D_x v\big(X(s, a), s\big)$ from $K$ to a continuous function on $\mathbb R$, constant on each side of $K$. The principal matrix solution of $Y' = A Y$, $Y(t_0) = I$, exists on $\mathbb R$ and agrees with $D_a X(\cdot, a)$ on $K$ by uniqueness, so Liouville's formula gives $\det D_a X(t, a) = \exp\big(\int_{t_0}^{t} \operatorname{tr} A(s)\, ds\big) > 0$.

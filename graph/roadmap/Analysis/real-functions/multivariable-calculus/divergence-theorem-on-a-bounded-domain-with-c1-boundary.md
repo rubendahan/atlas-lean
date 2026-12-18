@@ -13,7 +13,7 @@ $$\int_{\Omega} (\nabla \cdot X)(x)\, dx = \int_{\partial \Omega} X(x) \cdot \nu
 - [Divergence](../../partial-differential-equations/singularity-formation-for-the-euler-equations/div.md)
 - [Bochner integral](../../../MeasureTheory/integration/nonnegative-lebesgue-integral/lebesgue-integral/integral.md)
 - [Surface measure of $\partial \Omega$](../../../Biology/cancer-genomics/branching-and-phenotype-structured-tumour-models/phenotype-structured-models-of-tumour-evolution/part-02/surface-measure.md)
-- [Hausdorff measure on an embedded C¹ submanifold](../../../MeasureTheory/geometric-measure-theory/euclidean-hausdorff-measure/hausdorff-measure-on-an-embedded-c1-submanifold.md), with $n = 2$ and $k = 1$: the source defines the surface measure of $\partial \Omega$ in a local parametrization $\Psi$ of the boundary as $\sqrt{\det(D\Psi^{\mathsf T} D\Psi)}\, dy$, which this page identifies with $dA$. Since $\partial \Omega$ is compact and covered by finitely many such parametrizations, each restricted to a compact set on which its density is bounded, $dA(\partial \Omega)$ is finite.
+- [Gradient of a function on Euclidean coordinate space](../../../Probability/stochastic-calculus/fokker-planck-equation/grad.md)
 
 ## Proof depends on
 
@@ -21,6 +21,7 @@ $$\int_{\Omega} (\nabla \cdot X)(x)\, dx = \int_{\partial \Omega} X(x) \cdot \nu
 - [Integral of a derivative on an ordered interval](../integration/integral-of-a-derivative-on-an-ordered-interval.md) and [the product integral as an iterated integral](../../../MeasureTheory/integration/iterated-integrals/product-integral-as-an-iterated-integral.md): the case of a field supported in a compact subset of a coordinate half-space.
 - [Change of variables on an injective differentiable image](change-of-variables-on-an-injective-differentiable-image.md): the identity is unchanged under a $C^1$ change of coordinates.
 - [Smooth partition of unity on a set](../../../Geometry/differential-geometry/differentiable-manifolds/smooth-bump-functions-and-partitions-of-unity/smooth-partition-of-unity/smooth-partition-of-unity-on-a-set.md): the local identities are added together.
+- [Hausdorff measure on an embedded C¹ submanifold](../../../MeasureTheory/geometric-measure-theory/euclidean-hausdorff-measure/hausdorff-measure-on-an-embedded-c1-submanifold.md), with $n = 2$ and $k = 1$: the source defines the surface measure of $\partial \Omega$ in a local parametrization $\Psi$ of the boundary as $\sqrt{\det(D\Psi^{\mathsf T} D\Psi)}\, dy$, which this page identifies with $dA$. Since $\partial \Omega$ is compact and covered by finitely many such parametrizations, each restricted to a compact set on which its density is bounded, $dA(\partial \Omega)$ is finite.
 
 ## Remarks
 

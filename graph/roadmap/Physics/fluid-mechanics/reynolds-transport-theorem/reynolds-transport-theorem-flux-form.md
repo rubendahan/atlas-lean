@@ -10,7 +10,6 @@ where $dA$ is the surface measure of $\partial \Omega(t)$: two-dimensional Hausd
 
 ## Depends on
 
-- [Reynolds transport theorem for a region carried by a flow](reynolds-transport-theorem-volume-form.md): the same particle paths and regions $\Omega(t)$; the proof starts from its formula.
 - [Fréchet derivative at a point](../../../Analysis/calculus-in-normed-spaces/frechet-derivatives/derivative-at-a-point.md)
 - [Continuous differentiability on a set](../../../Analysis/calculus-in-normed-spaces/smooth-maps/continuous-differentiability-on-a-set.md)
 - [Bochner integral](../../../MeasureTheory/integration/nonnegative-lebesgue-integral/lebesgue-integral/integral.md)
@@ -18,11 +17,12 @@ where $dA$ is the surface measure of $\partial \Omega(t)$: two-dimensional Hausd
 - [Gradient of a function on Euclidean coordinate space](../../../Probability/stochastic-calculus/fokker-planck-equation/grad.md)
 - [Has C1 Boundary With Normal](../../fields-electromagnetism/electrostatics/has-c1-boundary-with-normal.md): the $C^1$ boundary and its outward unit normal.
 - [Surface measure of $\partial \Omega$](../../../Biology/cancer-genomics/branching-and-phenotype-structured-tumour-models/phenotype-structured-models-of-tumour-evolution/part-02/surface-measure.md)
-- [Divergence theorem on a bounded domain in ℝ³ with C¹ boundary](../../../Analysis/real-functions/multivariable-calculus/divergence-theorem-on-a-bounded-domain-with-c1-boundary.md): the proof applies it, for each $t$, to $G = U$, $\Omega(t)$ and $X = f(\cdot, t)\, v(\cdot, t)$, turning $\int_{\Omega(t)} \nabla \cdot (f v)\, dx$ in the volume form into the boundary integral.
 
 ## Proof depends on
 
+- [Reynolds transport theorem for a region carried by a flow](reynolds-transport-theorem-volume-form.md): the proof starts from its formula, for the same particle paths and regions $\Omega(t)$.
 - [The differential of a nonlinear ODE with respect to its initial data](../../../Analysis/ordinary-differential-equations/dependence-on-initial-data/first-variation-of-a-nonautonomous-banach-ode.md): $X(t, \cdot)$ is continuous on $U_0$, so the image $X(t, \overline{\Omega_0})$ of the compact set $\overline{\Omega_0} \subseteq U_0$ is compact and lies in $U$. It contains $\Omega(t)$, and it lies in $\overline{\Omega(t)}$ because $\Omega_0$ is dense in $\overline{\Omega_0}$; being closed, it equals $\overline{\Omega(t)}$. So $\Omega(t)$ is bounded, its closure lies in the open set $U$, and $f(\cdot, t)\, v(\cdot, t)$ is continuously differentiable on $U$, as the divergence theorem requires.
+- [Divergence theorem on a bounded domain in ℝ³ with C¹ boundary](../../../Analysis/real-functions/multivariable-calculus/divergence-theorem-on-a-bounded-domain-with-c1-boundary.md): the proof applies it, for each $t$, to $G = U$, $\Omega(t)$ and $X = f(\cdot, t)\, v(\cdot, t)$, turning $\int_{\Omega(t)} \nabla \cdot (f v)\, dx$ in the volume form into the boundary integral.
 
 ## Sources
 
