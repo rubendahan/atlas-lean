@@ -2,7 +2,7 @@
 
 In the thin-gap approximation for slow viscous flow between two close parallel plates, a flow driven by a pressure that varies only along the plates has a parabolic profile across the gap. Its velocity along the plates at each height is the gradient of a multiple of the pressure, so that its circulation around every closed curve parallel to the plates, for instance around an obstacle, is zero.
 
-Let $h > 0$ and $\mu > 0$, let $\Omega \subseteq \mathbb R^2$ be open, and let $P \in C^2(\Omega)$ be real-valued. In the gap $\Omega \times [0, h]$ between the plates $z = 0$ and $z = h$ define the Hele-Shaw velocity field
+Let $h > 0$ and $\mu > 0$, let $\Omega \subseteq \mathbb R^2$ be open, and let $P \in C^1(\Omega)$ be real-valued. In the gap $\Omega \times [0, h]$ between the plates $z = 0$ and $z = h$ define the Hele-Shaw velocity field
 
 $$u = \frac{z(z - h)}{2\mu}\,\frac{\partial P}{\partial x}, \qquad v = \frac{z(z - h)}{2\mu}\,\frac{\partial P}{\partial y}, \qquad w = 0,$$
 
@@ -23,12 +23,12 @@ with the pressure $P(x, y)$ independent of $z$. Then:
 
 - [Partial derivative along a coordinate axis](../../../Analysis/real-functions/multivariable-calculus/partial-derivatives-and-symmetry-of-mixed-partia/partial-deriv.md)
 - [Gradient of a function on Euclidean coordinate space](../../../Probability/stochastic-calculus/fokker-planck-equation/grad.md)
-- [Continuous differentiability on a set](../../../Analysis/calculus-in-normed-spaces/smooth-maps/continuous-differentiability-on-a-set.md): the class $C^2(\Omega)$ of the pressure on the open set $\Omega$, and the $C^1$ pieces of the curves in item 3.
+- [Continuous differentiability on a set](../../../Analysis/calculus-in-normed-spaces/smooth-maps/continuous-differentiability-on-a-set.md): the class $C^1(\Omega)$ of the pressure on the open set $\Omega$, and the $C^1$ pieces of the curves in item 3.
 
 ## Proof depends on
 
-- [Chain rule for Jacobian matrices](../../../Analysis/real-functions/multivariable-calculus/jacobian-matrix/jacobian-matrix-comp.md): on each $C^1$ piece of $\gamma$, the derivative of $t \mapsto \phi_z(\gamma(t))$ is $\nabla\phi_z(\gamma(t))\cdot\gamma'(t)$, since $\phi_z$ is differentiable at every point of the open set $\Omega$.
-- [Integral of a derivative on an ordered interval](../../../Analysis/real-functions/integration/integral-of-a-derivative-on-an-ordered-interval.md): for item 2, with the antiderivative $z^3/3 - hz^2/2$ of $z(z - h)$, it gives $\frac{1}{h}\int_0^h z(z - h)\,dz = -h^2/6$; for item 3, the integral over each piece of $\gamma$ is the change of $\phi_z$ between its ends, and these changes add up to zero around the closed curve.
+- [Integral of a derivative on an ordered interval](../../../Analysis/real-functions/integration/integral-of-a-derivative-on-an-ordered-interval.md): for item 2, with the antiderivative $z^3/3 - hz^2/2$ of $z(z - h)$, it gives $\frac{1}{h}\int_0^h z(z - h)\,dz = -h^2/6$.
+- [Integral of an exact one-form along a piecewise differentiable path](../../../Analysis/not-yet-classified/path-independence/curve-integral-eq-sub-of-is-piecewise-c1.md): for item 3, applied to the one-form $u\,dx + v\,dy$, which is continuous because $P \in C^1(\Omega)$, and to $\phi_z$ extended by $0$ outside $\Omega$, which does not change its derivative at the points of the open set $\Omega$, where it is $u\,dx + v\,dy$ by item 2. A closed curve starts and ends at the same point, so the circulation is $\phi_z(\gamma(1)) - \phi_z(\gamma(0)) = 0$.
 
 ## Remarks
 
