@@ -14,6 +14,22 @@ both integrals being lower Lebesgue integrals of nonnegative functions, with val
 
 In particular $\int_A J_f\, d\mathcal L^n = \mathcal H^n(f(A))$ when $f$ is injective on $A$.
 
+## Depends on
+
+- [Fréchet derivative at a point](../../../Analysis/calculus-in-normed-spaces/frechet-derivatives/derivative-at-a-point.md)
+- [Partial derivative on Euclidean coordinate space](../../../Probability/stochastic-calculus/fokker-planck-equation/pderiv.md)
+- [Determinant of a linear map](../../../LinearAlgebra/determinants-and-matrix-identities/determinants-of-linear-maps/determinant-of-a-linear-map/det.md)
+- [Normalized Hausdorff measure](../../../Geometry/differential-geometry/differentiable-manifolds/riemannian-geometry/riemannian-volume/normalized-hausdorff-measure.md)
+- [Carathéodory measurable set](../../measures/carath-odory-measurability-for-outer-measures/carath-odory-measurable-sets/is-caratheodory.md): the $\mathcal H^n$-measurable and Lebesgue measurable sets.
+- [Borel sets are Carathéodory measurable for a metric outer measure](../hausdorff-measure/borel-sets-and-metric-outer-measures/borel-le-caratheodory.md): the Borel sets are $\mathcal H^n$-measurable, as the statement says.
+- [Lower Lebesgue integral](../../integration/nonnegative-lebesgue-integral/lebesgue-integral/lintegral.md)
+
+## Proof depends on
+
+- [Hausdorff measure on Euclidean space](hausdorff-measure-eq-smul-volume.md) and [Normalized Hausdorff Measure euclidean Space](../../../Geometry/differential-geometry/differentiable-manifolds/riemannian-geometry/riemannian-volume/normalized-hausdorff-measure-euclidean-s.md): $\mathcal H^n$ agrees with Lebesgue measure on $\mathbb R^n$, which the comparison with linear maps uses.
+
+The proof's other ingredients that are already stated are Mathlib declarations without a page of their own, listed in the Expansion below.
+
 ## Expansion
 
 A good expansion follows the proof in the cited source. Several of its ingredients are already stated, in pinned Mathlib or on pages of this wiki:
