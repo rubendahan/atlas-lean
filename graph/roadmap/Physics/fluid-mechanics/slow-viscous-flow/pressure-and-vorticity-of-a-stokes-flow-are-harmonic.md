@@ -21,12 +21,13 @@ For planar flows the same holds for the stream function:
 - [Laplacian on a vector space as a sum of second directional derivatives](../../../Geometry/differential-geometry/differentiable-manifolds/riemannian-geometry/spectral-geometry/laplace-beltrami-operator/laplacian-vector-space.md)
 - [Divergence of a vector field](../../../Probability/stochastic-calculus/fokker-planck-equation/divergence.md)
 - [Gradient of a function on Euclidean coordinate space](../../../Probability/stochastic-calculus/fokker-planck-equation/grad.md)
+- [Partial derivative along a coordinate axis](../../../Analysis/real-functions/multivariable-calculus/partial-derivatives-and-symmetry-of-mixed-partia/partial-deriv.md): the derivatives in item 4.
 - [Euclidean curl](../rotational-fluid-motion/euclidean-curl.md)
-- [Continuous differentiability on a set](../../../Analysis/calculus-in-normed-spaces/smooth-maps/continuous-differentiability-on-a-set.md): the classes $C^k(V)$ and $C^k(\Omega)$ on the open sets $V$ and $\Omega$.
+- [Continuous differentiability on a set](../../../Analysis/calculus-in-normed-spaces/smooth-maps/continuous-differentiability-on-a-set.md): the classes $C^k(V)$ and $C^k(\Omega)$.
 
 ## Proof depends on
 
-- [Symmetry of mixed partial derivatives (Clairaut's theorem)](../../../Analysis/real-functions/multivariable-calculus/partial-derivatives-and-symmetry-of-mixed-partia/iterated-partial-deriv-commute.md)
+- [Symmetry of mixed partial derivatives (Clairaut's theorem)](../../../Analysis/real-functions/multivariable-calculus/partial-derivatives-and-symmetry-of-mixed-partia/iterated-partial-deriv-commute.md): taking the divergence, the curl and the Laplacian of the momentum equation.
 
 ## Remarks
 

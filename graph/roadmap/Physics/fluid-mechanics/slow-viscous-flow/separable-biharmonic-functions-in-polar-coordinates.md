@@ -23,12 +23,15 @@ Products of a function of $x$ and a function of $y$ are treated in [All real sep
 - [Complex cosine](../../../Analysis/special-functions/elementary-transcendental-functions/real-and-complex-exponential-functions/complex-cosine.md)
 - [Complex exponential in real coordinates](../../../Analysis/special-functions/elementary-transcendental-functions/real-and-complex-exponential-functions/complex-exponential-in-real-coordinates.md)
 - [Real logarithm](../../../Analysis/special-functions/elementary-transcendental-functions/real-logarithm/log.md)
-- [Continuous differentiability on a set](../../../Analysis/calculus-in-normed-spaces/smooth-maps/continuous-differentiability-on-a-set.md): the classes $C^4(I)$ and $C^4(S_I)$ on the open sets $I$ and $S_I$.
+- [Continuous differentiability on a set](../../../Analysis/calculus-in-normed-spaces/smooth-maps/continuous-differentiability-on-a-set.md): the classes $C^4(I)$ and $C^4(S_I)$.
 
 ## Proof depends on
 
-- [The planar Laplacian in polar coordinates](../../../Analysis/potential-theory/poisson-integral-formula-on-a-disc/fourier-separation/planar-laplacian-in-polar-coordinates.md)
-- [Variation of constants on a compact interval](../../../Analysis/ordinary-differential-equations/variation-of-constants-on-a-compact-interval.md): written as a first-order system with constant coefficients in $\mathbb C^4$, the equation for $f$ has on every compact subinterval of $I$ exactly one solution for each initial value (forwards, and backwards after $\theta \mapsto -\theta$), so its solutions on $I$ form a four-dimensional space, which the four listed functions, independent when $\lambda \notin \{0, 1, 2\}$, span.
+- [The planar Laplacian in polar coordinates](../../../Analysis/potential-theory/poisson-integral-formula-on-a-disc/fourier-separation/planar-laplacian-in-polar-coordinates.md): the Laplacian of $r^\lambda f(\theta)$, applied twice, to real and imaginary parts.
+- [The complex exponential is holomorphic and equal to its own derivative](../../../Analysis/special-functions/elementary-transcendental-functions/real-and-complex-exponential-functions/complex-exponential-derivative.md): derivatives of $r^\lambda$ and of the sines and cosines.
+- [Chain rule for Jacobian matrices](../../../Analysis/real-functions/multivariable-calculus/jacobian-matrix/jacobian-matrix-comp.md): the same derivatives.
+- [Variation of constants on a compact interval](../../../Analysis/ordinary-differential-equations/variation-of-constants-on-a-compact-interval.md): the solutions of the equation for $f$ on $I$ form a four-dimensional space.
+- [A linearly dependent family has vanishing Wronskian](../../../Analysis/calculus-in-normed-spaces/smooth-maps/iterated-derivatives-in-one-variable/wronskian-eq-zero-of-not-linear-independ.md): the four listed functions are independent when $\lambda \notin \{0, 1, 2\}$.
 
 ## Remarks
 

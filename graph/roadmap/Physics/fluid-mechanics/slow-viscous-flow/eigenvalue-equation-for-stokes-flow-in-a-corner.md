@@ -23,6 +23,7 @@ For $B, D$ as in item 1, the real part $\operatorname{Re}\Psi_{B,D}$ is a real-v
 
 - [Laplacian on a vector space as a sum of second directional derivatives](../../../Geometry/differential-geometry/differentiable-manifolds/riemannian-geometry/spectral-geometry/laplace-beltrami-operator/laplacian-vector-space.md)
 - [Euclidean curl](../rotational-fluid-motion/euclidean-curl.md)
+- [Partial derivative along a coordinate axis](../../../Analysis/real-functions/multivariable-calculus/partial-derivatives-and-symmetry-of-mixed-partia/partial-deriv.md): the derivatives of the stream function in $r$ and $\theta$.
 - [Complex sine](../../../Analysis/special-functions/elementary-transcendental-functions/real-and-complex-exponential-functions/complex-sine.md)
 - [Complex cosine](../../../Analysis/special-functions/elementary-transcendental-functions/real-and-complex-exponential-functions/complex-cosine.md)
 - [Complex exponential in real coordinates](../../../Analysis/special-functions/elementary-transcendental-functions/real-and-complex-exponential-functions/complex-exponential-in-real-coordinates.md)
@@ -30,7 +31,9 @@ For $B, D$ as in item 1, the real part $\operatorname{Re}\Psi_{B,D}$ is a real-v
 
 ## Proof depends on
 
-- [Separable biharmonic functions in polar coordinates](separable-biharmonic-functions-in-polar-coordinates.md)
+- [Separable biharmonic functions in polar coordinates](separable-biharmonic-functions-in-polar-coordinates.md): each $\Psi_{B,D}$ is biharmonic.
+- [The complex exponential is holomorphic and equal to its own derivative](../../../Analysis/special-functions/elementary-transcendental-functions/real-and-complex-exponential-functions/complex-exponential-derivative.md): the derivatives of $\Psi_{B,D}$ in $r$ and $\theta$.
+- [Addition law for the complex exponential](../../../Analysis/special-functions/elementary-transcendental-functions/real-and-complex-exponential-functions/addition-law-for-the-complex-exponential.md): the product-to-sum formulas for the determinant of the wall conditions.
 
 ## Remarks
 

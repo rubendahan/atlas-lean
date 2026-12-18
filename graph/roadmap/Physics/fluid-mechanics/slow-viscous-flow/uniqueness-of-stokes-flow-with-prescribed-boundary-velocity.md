@@ -13,13 +13,14 @@ where the Laplacian $\Delta$ acts on each component. If $u_1 = u_2$ on $\partial
 - [Laplacian on a vector space as a sum of second directional derivatives](../../../Geometry/differential-geometry/differentiable-manifolds/riemannian-geometry/spectral-geometry/laplace-beltrami-operator/laplacian-vector-space.md)
 - [Divergence of a vector field](../../../Probability/stochastic-calculus/fokker-planck-equation/divergence.md)
 - [Gradient of a function on Euclidean coordinate space](../../../Probability/stochastic-calculus/fokker-planck-equation/grad.md)
-- [Continuous differentiability on a set](../../../Analysis/calculus-in-normed-spaces/smooth-maps/continuous-differentiability-on-a-set.md): the classes $C^k(\overline V)$, taken, as the statement says, for functions $C^k$ on an open neighbourhood of $\overline V$.
+- [Continuous differentiability on a set](../../../Analysis/calculus-in-normed-spaces/smooth-maps/continuous-differentiability-on-a-set.md): the classes $C^k(\overline V)$, of functions $C^k$ on a neighbourhood of $\overline V$.
 
 ## Proof depends on
 
-- [Stokes' theorem for a smooth manifold with boundary](../../../Geometry/differential-geometry/differentiable-manifolds/differential-forms-and-integration/stokes-theorem-on-manifolds-with-boundary/stokes-for-a-smooth-manifold-with-boundary.md)
-- [A nonnegative function with integral zero vanishes almost everywhere](../../../MeasureTheory/integration/nonnegative-lebesgue-integral/lebesgue-integral/lintegral-eq-zero-iff.md): the energy identity gives $\int_V|\nabla(u_1 - u_2)|^2\,dV = 0$, so $\nabla(u_1 - u_2) = 0$ almost everywhere in $V$; being continuous, it then vanishes at every point of $V$, since a point where it did not vanish would have a neighbourhood ball, of positive volume, on which it does not vanish.
-- [Is const of mfderiv eq zero](../../../Geometry/differential-geometry/differentiable-manifolds/derivatives/derivatives-and-tangent-maps-on-manifolds/derivative-of-a-map-between-manifolds/is-const-of-mfderiv-eq-zero-2.md): the difference of the two velocities, whose derivative vanishes, is constant on each connected component of $V$.
+- [Product rule for partial derivatives](../../../Probability/stochastic-calculus/fokker-planck-equation/pderiv-mul.md): the energy identity for the difference of the two flows.
+- [Stokes' theorem for a smooth manifold with boundary](../../../Geometry/differential-geometry/differentiable-manifolds/differential-forms-and-integration/stokes-theorem-on-manifolds-with-boundary/stokes-for-a-smooth-manifold-with-boundary.md): the divergence term of that identity, whose boundary integral vanishes.
+- [A nonnegative function with integral zero vanishes almost everywhere](../../../MeasureTheory/integration/nonnegative-lebesgue-integral/lebesgue-integral/lintegral-eq-zero-iff.md): the gradient of the difference vanishes almost everywhere, hence everywhere by continuity.
+- [Is const of mfderiv eq zero](../../../Geometry/differential-geometry/differentiable-manifolds/derivatives/derivatives-and-tangent-maps-on-manifolds/derivative-of-a-map-between-manifolds/is-const-of-mfderiv-eq-zero-2.md): the difference is constant on each connected component of $V$.
 
 ## Remarks
 
