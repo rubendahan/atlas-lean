@@ -12,7 +12,7 @@ $$\Delta^2\Psi(r\cos\theta, r\sin\theta) = r^{\lambda - 4}\left(\frac{d^2}{d\the
 
 Hence $\Delta^2\Psi = 0$ on $S_I$ if and only if $f$ solves $\left(\frac{d^2}{d\theta^2} + \lambda^2\right)\left(\frac{d^2}{d\theta^2} + (\lambda - 2)^2\right)f = 0$ on $I$. If $\lambda \notin \{0, 1, 2\}$, the solutions $f \in C^4(I;\mathbb C)$ of this equation are exactly the functions
 
-$$f(\theta) = A\sin\lambda\theta + B\cos\lambda\theta + C\sin(\lambda - 2)\theta + D\cos(\lambda - 2)\theta \qquad (A, B, C, D \in \mathbb C).$$
+$$f(\theta) = A\sin(\lambda\theta) + B\cos(\lambda\theta) + C\sin((\lambda - 2)\theta) + D\cos((\lambda - 2)\theta) \qquad (A, B, C, D \in \mathbb C).$$
 
 Products of a function of $x$ and a function of $y$ are treated in [All real separated products solving the planar biharmonic equation](../../../Analysis/partial-differential-equations/elliptic-rigidity-extrema-and-inverse-problems/separated-products-for-the-planar-biharmonic-equation.md).
 

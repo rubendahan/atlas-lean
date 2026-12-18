@@ -27,10 +27,11 @@ where $\Delta = \partial^2/\partial x^2 + \partial^2/\partial y^2$ acts on each 
 - [The pressure and vorticity of a Stokes flow are harmonic](pressure-and-vorticity-of-a-stokes-flow-are-harmonic.md): the stream function is biharmonic.
 - [The planar Laplacian in polar coordinates](../../../Analysis/potential-theory/poisson-integral-formula-on-a-disc/fourier-separation/planar-laplacian-in-polar-coordinates.md): the radial equation of the $\sin\theta$ coefficient on the exterior annuli.
 - [Coefficient identity for a $C^1$ periodic function](../../../Analysis/harmonic-analysis/fourier-series/absolutely-convergent-fourier-series/fourier-coeff-on-eq-of-has-deriv-at.md): integrating by parts in $\theta$ for that coefficient and the matching coefficients of the velocity.
-- [Norm of an integral](../../../MeasureTheory/integration/nonnegative-lebesgue-integral/lebesgue-integral/norm-integral-le-integral-norm.md): the errors in the Fourier coefficients of the velocity on each circle are at most the uniform velocity error there, which passes the limits at the wall and at infinity to the coefficients.
+- [Norm of an integral](../../../MeasureTheory/integration/nonnegative-lebesgue-integral/lebesgue-integral/norm-integral-le-integral-norm.md): on each circle, a velocity error at most $E$ gives errors at most $4E/\pi$ in the Fourier coefficients of the velocity, normalised by $1/\pi$, which passes the limits at the wall and at infinity to the coefficients.
 - [Indicial powers for the biharmonic mode](../../../Analysis/potential-theory/biharmonic-fourier-modes-in-a-disk/indicial-powers-for-the-biharmonic-mode.md): the power solutions $r^{-1}$, $r$ and $r^3$ of the radial equation.
 - [Variation of constants on a compact interval](../../../Analysis/ordinary-differential-equations/variation-of-constants-on-a-compact-interval.md): after $r = e^t$, the radial equation has a four-dimensional solution space, which $r\ln r$, the further solution in Stokes's Eq. (130), completes.
 - [Real logarithm](../../../Analysis/special-functions/elementary-transcendental-functions/real-logarithm/log.md): the substitution $r = e^t$ and the solution $r\ln r$.
+- [Derivative of a logarithm branch](../../../Analysis/special-functions/elementary-transcendental-functions/the-principal-logarithm-of-a-product/derivative-of-a-logarithm-branch.md): on the positive real axis, where the principal branch is the real logarithm, $\frac{d}{dr}\ln r = 1/r$, for the substitution $r = e^t$ and the solution $r\ln r$.
 
 ## Remarks
 

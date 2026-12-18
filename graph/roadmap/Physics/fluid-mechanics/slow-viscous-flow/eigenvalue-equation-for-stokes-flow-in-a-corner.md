@@ -1,16 +1,16 @@
 # Eigenvalue equation for Stokes flow in a corner
 
-The stream function of a planar Stokes flow is biharmonic ([The pressure and vorticity of a Stokes flow are harmonic](pressure-and-vorticity-of-a-stokes-flow-are-harmonic.md)). In a corner between two rigid walls, for an exponent $\lambda$ other than $0$ and $1$, there are coefficients $B$ and $D$, not both zero, for which the stream function $r^\lambda(B\cos\lambda\theta + D\cos(\lambda - 2)\theta)$, even about the bisector, satisfies no-slip on both walls exactly when $\lambda$ solves a transcendental equation. For a right angle the source uses a complex root of it to describe eddies near the vertex.
+The stream function of a planar Stokes flow is biharmonic ([The pressure and vorticity of a Stokes flow are harmonic](pressure-and-vorticity-of-a-stokes-flow-are-harmonic.md)). In a corner between two rigid walls, for an exponent $\lambda$ other than $0$ and $1$, there are coefficients $B$ and $D$, not both zero, for which the stream function $r^\lambda(B\cos(\lambda\theta) + D\cos((\lambda - 2)\theta))$, even about the bisector, satisfies no-slip on both walls exactly when $\lambda$ solves a transcendental equation. For a right angle the source uses a complex root of it to describe eddies near the vertex.
 
 Let $0 < \alpha < \pi$, write $S_\alpha = \{(r\cos\theta, r\sin\theta) : r > 0,\ -\alpha < \theta < \alpha\}$ for the corner of opening angle $2\alpha$ with walls $\theta = \pm\alpha$, and let $\lambda \in \mathbb C$ with $\lambda \neq 0$ and $\lambda \neq 1$. For $B, D \in \mathbb C$ let $\Psi_{B,D}$ be the function on $\overline{S_\alpha}\setminus\{0\}$ given in the polar coordinates $r > 0$, $-\alpha \le \theta \le \alpha$ by
 
-$$\Psi_{B,D}(r, \theta) = r^\lambda\big(B\cos\lambda\theta + D\cos(\lambda - 2)\theta\big), \qquad r^\lambda = e^{\lambda\ln r},$$
+$$\Psi_{B,D}(r, \theta) = r^\lambda\big(B\cos(\lambda\theta) + D\cos((\lambda - 2)\theta)\big), \qquad r^\lambda = e^{\lambda\ln r},$$
 
 and give a stream function $\Psi$ the velocity field $u = \nabla\times(\Psi e_z)$, where $e_z$ is the unit vector normal to the plane and $\Psi$ is extended to the points $(x, y, z)$ of $\mathbb R^3$ with $(x, y)$ in its domain independently of $z$, the curl being taken of the real and imaginary parts; its polar components are
 
 $$u_r = \frac{1}{r}\frac{\partial\Psi}{\partial\theta}, \qquad u_\theta = -\frac{\partial\Psi}{\partial r} .$$
 
-Each $\Psi_{B,D}$ is even in $\theta$ and biharmonic on $S_\alpha$. The following are equivalent:
+The same formula defines $\Psi_{B,D}$ on the wider open sector $|\theta| < \pi$, which contains $\overline{S_\alpha}\setminus\{0\}$, and the velocity on the walls is the velocity of that function there. Each $\Psi_{B,D}$ is even in $\theta$ and biharmonic on $S_\alpha$. The following are equivalent:
 
 1. there are $B, D \in \mathbb C$, not both zero, such that the velocity field of $\Psi_{B,D}$ vanishes on both walls $\theta = \pm\alpha$, for every $r > 0$;
 2. $\lambda$ satisfies
