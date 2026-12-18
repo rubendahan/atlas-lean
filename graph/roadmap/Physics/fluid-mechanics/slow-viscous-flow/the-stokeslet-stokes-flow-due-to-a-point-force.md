@@ -13,11 +13,11 @@ that is, $u_i = G_{ij}F_j$, summing over $j$, with the Stokeslet tensor $G_{ij}(
 
     $$\int_{|x| = R}\left(\mu\,\frac{\partial u_k}{\partial x_i} - p\,\delta_{ik}\right)n_i\,dA = -F_k \qquad (k = 1, 2, 3).$$
 
-3. $u$ and $p$ are locally integrable on $\mathbb R^3$, and in the sense of distributions on $\mathbb R^3$
+3. In the sense of distributions on $\mathbb R^3$,
 
     $$\mu\,\Delta u - \nabla p = -F\,\delta_0, \qquad \nabla\cdot u = 0,$$
 
-    where $u$ and $p$ act on test functions $\varphi \in C_c^\infty(\mathbb R^3)$ by integration, so that their values at the origin are immaterial, and $\delta_0$ is the Dirac mass at the origin, $\delta_0(\varphi) = \varphi(0)$, restricted to compactly supported test functions: $(u, p)$ is the Stokes flow driven by a point force $F$ acting on the fluid at $0$.
+    where $u$ and $p$ stand for the functionals $\varphi \mapsto \int u\,\varphi\,dx$ and $\varphi \mapsto \int p\,\varphi\,dx$ on test functions $\varphi \in C_c^\infty(\mathbb R^3)$, so that their values at the origin are immaterial, and $\delta_0$ is the Dirac mass at the origin, $\delta_0(\varphi) = \varphi(0)$, restricted to compactly supported test functions: $(u, p)$ is the Stokes flow driven by a point force $F$ acting on the fluid at $0$.
 
 ## Depends on
 

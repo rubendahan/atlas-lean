@@ -25,6 +25,8 @@ For $B, D$ as in item 1, the real part $\operatorname{Re}\Psi_{B,D}$ is a real-v
 - [Euclidean curl](../rotational-fluid-motion/euclidean-curl.md)
 - [Complex sine](../../../Analysis/special-functions/elementary-transcendental-functions/real-and-complex-exponential-functions/complex-sine.md)
 - [Complex cosine](../../../Analysis/special-functions/elementary-transcendental-functions/real-and-complex-exponential-functions/complex-cosine.md)
+- [Complex exponential in real coordinates](../../../Analysis/special-functions/elementary-transcendental-functions/real-and-complex-exponential-functions/complex-exponential-in-real-coordinates.md)
+- [Real logarithm](../../../Analysis/special-functions/elementary-transcendental-functions/real-logarithm/log.md)
 
 ## Proof depends on
 
