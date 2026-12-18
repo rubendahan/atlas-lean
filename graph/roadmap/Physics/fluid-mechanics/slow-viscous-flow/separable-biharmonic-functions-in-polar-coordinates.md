@@ -36,7 +36,9 @@ Products of a function of $x$ and a function of $y$ are treated in [All real sep
 - [Variation of constants on a compact interval](../../../Analysis/ordinary-differential-equations/variation-of-constants-on-a-compact-interval.md): the solutions of the equation for $f$ on $I$ form a four-dimensional space.
 - [A unit determinant tests whether a family is a basis](../../../LinearAlgebra/eigenvalues-and-canonical-forms/smith-normal-form/basis-test-by-a-unit-determinant.md): a linear relation among the four listed functions on $I$, differentiated three times at a point of $I$, gives a relation among the columns of their matrix of values and first three derivatives there, whose determinant is nonzero when $\lambda \notin \{0, 1, 2\}$, so the functions are independent.
 - [Fréchet derivative of a sum](../../../Analysis/calculus-in-normed-spaces/frechet-derivatives/fr-chet-differentiability/sum.md): the derivative of a linear combination is the linear combination of the derivatives.
+- [Derivative of a product of functions with values in a normed algebra](../../../Analysis/calculus-in-normed-spaces/frechet-derivatives/derivative-of-a-product-in-a-normed-algebra.md): differentiating the constant multiples in the linear relation.
 - [A polynomial over an integral domain has at most as many roots as its degree](../../../Algebra/zeros-of-polynomials/card-roots-le-degree.md): that determinant reduces to a Vandermonde determinant in the four distinct exponents $\pm i\lambda$, $\pm i(\lambda - 2)$, which is nonzero.
+- [Modulus of the complex exponential](../../../Analysis/special-functions/elementary-transcendental-functions/real-and-complex-exponential-functions/modulus-of-the-complex-exponential.md): the exponentials at the chosen point are nonzero, so the diagonal factor of that matrix is invertible.
 
 ## Remarks
 

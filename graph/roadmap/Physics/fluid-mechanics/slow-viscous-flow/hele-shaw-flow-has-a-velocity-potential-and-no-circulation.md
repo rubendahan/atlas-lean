@@ -1,6 +1,6 @@
 # Hele-Shaw flow has a velocity potential proportional to the pressure and no circulation
 
-In the thin-gap approximation for slow viscous flow between two close parallel plates, a force-free flow driven by a pressure that varies only along the plates has a parabolic profile across the gap. Its velocity along the plates at each height is the gradient of a multiple of the pressure, so that its circulation around every closed curve parallel to the plates, for instance around an obstacle, is zero.
+In the thin-gap approximation for slow viscous flow between two close parallel plates, a flow with no body force, driven by a pressure that varies only along the plates, has a parabolic profile across the gap. Its velocity along the plates at each height is the gradient of a multiple of the pressure, so that its circulation around every closed curve parallel to the plates, for instance around an obstacle, is zero.
 
 Let $h > 0$ and $\mu > 0$, let $\Omega \subseteq \mathbb R^2$ be open, and let $P \in C^1(\Omega)$ be real-valued. In the gap $\Omega \times [0, h]$ between the plates $z = 0$ and $z = h$ define the Hele-Shaw velocity field
 
@@ -31,6 +31,7 @@ with the pressure $P(x, y)$ independent of $z$. Then:
 ## Proof depends on
 
 - [Integral of a derivative on an ordered interval](../../../Analysis/real-functions/integration/integral-of-a-derivative-on-an-ordered-interval.md): the gap average in item 2.
+- [Continuous linear maps commute with interval integrals](../../../MeasureTheory/integration/interval-integrals/continuous-linear-maps-commute-with-interval-integrals.md): the gap average in item 2, pulling the linear map $t \mapsto t\nabla P(x, y)$ through the integral in $z$.
 - [Integral of an exact one-form along a piecewise differentiable path](../../../Analysis/not-yet-classified/path-independence/curve-integral-eq-sub-of-is-piecewise-c1.md): item 3, with $\phi_z$, extended by $0$ outside $\Omega$, as a potential of the velocity at height $z$.
 
 ## Remarks
