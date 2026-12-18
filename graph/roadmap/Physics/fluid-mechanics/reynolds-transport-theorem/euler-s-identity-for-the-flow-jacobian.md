@@ -18,6 +18,7 @@ where $(\nabla \cdot v)(x, t)$ is the divergence of $v(\cdot, t)$ at $x$: the tr
 
 ## Depends on
 
+- [Classical solution of a first-order initial value problem](../../../Analysis/ordinary-differential-equations/maximal-solutions-and-global-existence/solution-of-a-first-order-initial-value-problem.md): the particle path through $a$, for the right-hand side $(t, x) \mapsto v(x, t)$ on the open set $I \times U$.
 - [Fréchet derivative at a point](../../../Analysis/calculus-in-normed-spaces/frechet-derivatives/derivative-at-a-point.md)
 - [Continuous differentiability on a set](../../../Analysis/calculus-in-normed-spaces/smooth-maps/continuous-differentiability-on-a-set.md)
 - [Partial derivative on Euclidean coordinate space](../../../Probability/stochastic-calculus/fokker-planck-equation/pderiv.md)
