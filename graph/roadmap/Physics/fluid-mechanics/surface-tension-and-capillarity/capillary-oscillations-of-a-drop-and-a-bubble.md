@@ -4,9 +4,9 @@ A drop of liquid, or a bubble, held spherical by surface tension oscillates abou
 
 Let $a > 0$, $\gamma > 0$ and $\rho, \rho' \ge 0$ with $\rho + \rho' > 0$. In the base state, an inviscid incompressible fluid of density $\rho$ fills the ball $|x| < a$ in $\mathbb R^3$ and another of density $\rho'$ fills $|x| > a$, both at rest and without gravity; the sphere $|x| = a$ carries surface tension $\gamma$, and the uniform pressures $p_0$ inside and $p_0'$ outside satisfy $p_0 - p_0' = 2\gamma/a$. Write $x = r\theta$ with $r = |x|$ and $\theta$ in the unit sphere $S^2$. Let $n \ge 2$ be an integer and $Y$ a real [spherical harmonic](../../../Analysis/harmonic-analysis/spherical-harmonics/README.md) of degree $n$, the restriction to $S^2$ of a real harmonic homogeneous polynomial of degree $n$ in three variables, with $Y \not\equiv 0$. Let $\sigma \ge 0$ and $\varepsilon \in \mathbb R$ be such that $\zeta = Y(\theta)\sin(\sigma t + \varepsilon)$ is not identically zero. In a small irrotational oscillation of amplitude $\delta$, to first order in $\delta$, the interface is $r = a + \delta\zeta(\theta, t)$, the velocity is $\delta\nabla\phi$ inside and $\delta\nabla\phi'$ outside, and the pressures are $p_0 - \delta\rho\,\partial\phi/\partial t$ inside and $p_0' - \delta\rho'\,\partial\phi'/\partial t$ outside, with the velocity potentials
 
-$$\phi = A\,r^nY(\theta)\cos(\sigma t + \varepsilon) \ (r < a), \qquad \phi' = A'\,r^{-n-1}Y(\theta)\cos(\sigma t + \varepsilon) \ (r > a)$$
+$$\phi = A\,P(x)\cos(\sigma t + \varepsilon) \ (r < a), \qquad \phi' = A'\,r^{-n-1}Y(\theta)\cos(\sigma t + \varepsilon) \ (r > a)$$
 
-for real constants $A$, $A'$. The first-order coefficients $\zeta$, $\phi$, $\phi'$ solve the linearised problem when
+for real constants $A$, $A'$, where $P$ is the harmonic homogeneous polynomial of degree $n$ whose restriction to $S^2$ is $Y$, so that $P(x) = r^nY(\theta)$ for $x \neq 0$. The first-order coefficients $\zeta$, $\phi$, $\phi'$ solve the linearised problem when
 
 $$\Delta\phi = 0 \ (r < a), \qquad \Delta\phi' = 0 \ (r > a), \qquad \phi' \to 0 \ (r \to \infty),$$
 
