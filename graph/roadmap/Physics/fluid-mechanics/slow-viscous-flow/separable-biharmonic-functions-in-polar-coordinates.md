@@ -2,7 +2,7 @@
 
 A function of the form $r^\lambda f(\theta)$ in plane polar coordinates is biharmonic exactly when $f$ solves a fourth-order linear equation with constant coefficients, whose solutions are combinations of $\cos$ and $\sin$ of $\lambda\theta$ and of $(\lambda - 2)\theta$ when $\lambda \notin \{0, 1, 2\}$.
 
-Let $\lambda \in \mathbb C$, let $I \subseteq \mathbb R$ be an open interval of length at most $2\pi$, and write $S_I = \{(r\cos\theta, r\sin\theta) : r > 0,\ \theta \in I\}$, on which $(r, \theta) \in (0, \infty) \times I$ are coordinates. For $f \in C^4(I;\mathbb C)$ let $\Psi$ be the function on $S_I$ with
+Let $\lambda \in \mathbb C$, let $I = (\theta_1, \theta_2)$ be an open interval with $0 < \theta_2 - \theta_1 \le 2\pi$, and write $S_I = \{(r\cos\theta, r\sin\theta) : r > 0,\ \theta \in I\}$, on which $(r, \theta) \in (0, \infty) \times I$ are coordinates. For $f \in C^4(I;\mathbb C)$ let $\Psi$ be the function on $S_I$ with
 
 $$\Psi(r\cos\theta, r\sin\theta) = r^\lambda f(\theta), \qquad r^\lambda = e^{\lambda\ln r} .$$
 

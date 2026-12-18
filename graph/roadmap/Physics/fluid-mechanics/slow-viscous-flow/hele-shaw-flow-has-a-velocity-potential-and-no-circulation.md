@@ -12,7 +12,7 @@ with the pressure $P(x, y)$ independent of $z$. Then:
 
     $$\mu\,\frac{\partial^2 u}{\partial z^2} = \frac{\partial P}{\partial x}, \qquad \mu\,\frac{\partial^2 v}{\partial z^2} = \frac{\partial P}{\partial y}, \qquad \frac{\partial P}{\partial z} = 0,$$
 
-    These are the momentum equations of the thin-gap approximation: the Stokes momentum equations for a flow with no velocity across the gap, in which the in-plane second derivatives of the velocity are neglected beside the one across the gap. They do not include the continuity equation, and the statement makes no claim about it.
+    These are the momentum equations of the thin-gap approximation: the Stokes momentum equations, with no body force, for a flow with no velocity across the gap, in which the in-plane second derivatives of the velocity are neglected beside the one across the gap. They do not include the continuity equation, and the statement makes no claim about it.
 2. For each $z \in [0, h]$, the velocity $(u, v)$ at height $z$ is the gradient on $\Omega$ of $\phi_z = z(z - h)P/(2\mu)$, and the velocity averaged across the gap is
 
     $$(\bar u, \bar v) = \frac{1}{h}\int_0^h (u, v)\,dz = -\frac{h^2}{12\mu}\,\nabla P .$$

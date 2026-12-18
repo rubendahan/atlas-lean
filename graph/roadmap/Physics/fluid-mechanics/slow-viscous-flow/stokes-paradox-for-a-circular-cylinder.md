@@ -1,6 +1,6 @@
 # Stokes' paradox for a circular cylinder
 
-A sphere in a uniform stream has a steady Stokes flow around it ([Stokes flow past a sphere](../stokes-settling-velocity/stokes-flow-past-a-sphere.md)), but a circular cylinder has none: the planar Stokes equations admit no solution that vanishes on the circle and tends to a nonzero uniform velocity at infinity.
+A sphere in a uniform stream has a steady Stokes flow around it ([Stokes flow past a sphere](../stokes-settling-velocity/stokes-flow-past-a-sphere.md)), but a circular cylinder has none: the planar Stokes equations with no body force admit no solution that vanishes on the circle and tends to a nonzero uniform velocity at infinity.
 
 Let $a > 0$, $\mu > 0$ and $U \in \mathbb R^2$ with $U \neq 0$, and write $\Omega = \{x \in \mathbb R^2 : |x| > a\}$ for the region outside the circle of radius $a$. There is no pair $(u, p)$ of a velocity field $u \in C^\infty(\Omega;\mathbb R^2)$ that extends continuously to $\overline\Omega$ and a pressure $p \in C^\infty(\Omega)$ such that
 
@@ -20,12 +20,14 @@ where $\Delta = \partial^2/\partial x^2 + \partial^2/\partial y^2$ acts on each 
 - [Real planar rotation matrices](../../../LinearAlgebra/special-matrices/rotation-matrices/real-planar-rotation-matrices.md): a rotation of the plane takes $U$ to $(|U|, 0)$.
 - [Laplacian comp linear Isometry Equiv](../../../Analysis/potential-theory/fundamental-solutions-of-the-laplacian/laplacian-comp-linear-isometry-equiv.md): the rotated velocity and pressure still solve the Stokes equations.
 - [Chain rule for Jacobian matrices](../../../Analysis/real-functions/multivariable-calculus/jacobian-matrix/jacobian-matrix-comp.md): the same change of coordinates, and the polar coordinates.
+- [Inverse function theorem](../../../Analysis/calculus-in-normed-spaces/inverse-function-theorem.md): local polar charts are smooth, so the stream function built in polar coordinates is smooth in Cartesian coordinates.
 - [Stokes' theorem for a smooth manifold with boundary](../../../Geometry/differential-geometry/differentiable-manifolds/differential-forms-and-integration/stokes-theorem-on-manifolds-with-boundary/stokes-for-a-smooth-manifold-with-boundary.md): on annuli, the flux of $u$ through the circles $|x| = \rho$ does not depend on $\rho$.
 - [Parameter derivative of a fixed-interval integral](../../../MeasureTheory/integration/differentiation-under-the-integral-sign/parameter-derivative-of-a-fixed-interval-integral.md): constructing a single-valued stream function in polar coordinates, and differentiating its $\sin\theta$ coefficient in $r$.
 - [Derivative of an interval integral at the upper endpoint](../../../Analysis/real-functions/integration/derivative-of-an-interval-integral-at-the-upper-endpoint.md): the same construction.
 - [Integral of a derivative on an ordered interval](../../../Analysis/real-functions/integration/integral-of-a-derivative-on-an-ordered-interval.md): the same construction.
 - [The pressure and vorticity of a Stokes flow are harmonic](pressure-and-vorticity-of-a-stokes-flow-are-harmonic.md): the stream function is biharmonic.
 - [The planar Laplacian in polar coordinates](../../../Analysis/potential-theory/poisson-integral-formula-on-a-disc/fourier-separation/planar-laplacian-in-polar-coordinates.md): the radial equation of the $\sin\theta$ coefficient on the exterior annuli.
+- [Radial equation for a biharmonic angular mode](../../../Analysis/potential-theory/biharmonic-fourier-modes-in-a-disk/radial-equation-for-a-biharmonic-angular-mode.md): its operator identity, local in $r$, gives $L_1(L_1f) = 0$ on each exterior annulus.
 - [Coefficient identity for a $C^1$ periodic function](../../../Analysis/harmonic-analysis/fourier-series/absolutely-convergent-fourier-series/fourier-coeff-on-eq-of-has-deriv-at.md): integrating by parts in $\theta$ for that coefficient and the matching coefficients of the velocity.
 - [Norm of an integral](../../../MeasureTheory/integration/nonnegative-lebesgue-integral/lebesgue-integral/norm-integral-le-integral-norm.md): on each circle, a velocity error at most $E$ gives errors at most $4E/\pi$ in the Fourier coefficients of the velocity, normalised by $1/\pi$, which passes the limits at the wall and at infinity to the coefficients.
 - [Indicial powers for the biharmonic mode](../../../Analysis/potential-theory/biharmonic-fourier-modes-in-a-disk/indicial-powers-for-the-biharmonic-mode.md): the power solutions $r^{-1}$, $r$ and $r^3$ of the radial equation.
